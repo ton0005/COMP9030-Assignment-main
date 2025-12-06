@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Version History </title>
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="../../shared/css/variables.css" />
+  <link rel="stylesheet" href="../../shared/css/reset.css" />
+  <link rel="stylesheet" href="../../shared/css/typography.css" />
+  <link rel="stylesheet" href="../../shared/css/utilities.css" />
+
+  <!-- Admin Navbar + Footer -->
+  <link rel="stylesheet" href="../../components/navbar-admin/navbar.css" />
+  <link rel="stylesheet" href="../../components/footer/footer.css" />
+
+  <!-- Page CSS -->
+<link rel="stylesheet" href="./audit-trail.css" />
+
+</head>
+<body class="audit-trail">
+  <!-- Navbar -->
+  <div id="navbar-admin-placeholder"></div>
+
+  <main class="admin-history-main">
+    <header class="page-head">
+      <h1 class="page-title">Version History</h1>
+      <p class="muted" id="entryMeta">Entry: <span id="entryTitle">Loading…</span> (<span id="entryId">—</span>)</p>
+      <div class="head-actions">
+        <a id="backToArt" class="btn" href="../art-detail-page/art-detail-page.html">← Back to Art</a>
+      </div>
+    </header>
+
+    <!-- History panel -->
+    <section class="history card" id="version-history" aria-labelledby="history-title">
+      <header class="history__header">
+        <h2 id="history-title">Text Changes</h2>
+        <p class="muted">Compare any two versions and optionally rollback (creates a new version).</p>
+      </header>
+
+      <div class="history__grid">
+        <!-- Left: list & actions -->
+        <aside class="history__list" aria-label="Versions">
+          <div class="history__actions">
+            <button class="btn btn-primary" id="btnCompare" disabled>Compare (select 2)</button>
+            <button class="btn" id="btnRefresh">Refresh</button>
+          </div>
+
+          <ul id="versionList" class="timeline" role="list">
+            <!-- injected by JS -->
+          </ul>
+        </aside>
+
+        <!-- Right: diff -->
+        <div class="history__diff">
+          <div class="diff__header">
+            <h3 class="diff__title">Compare</h3>
+            <div class="diff__legend">
+              <span class="legend legend--add">Added</span>
+              <span class="legend legend--del">Removed</span>
+            </div>
+          </div>
+
+          <div class="diff__body" id="diffOutput">
+            <p class="muted">Select two versions on the left and click <strong>Compare</strong>.</p>
+          </div>
+
+          <div class="rollback">
+            <label for="rollbackVersion" class="label">Rollback to:</label>
+            <select id="rollbackVersion" class="select"></select>
+            <button class="btn btn-danger" id="btnRollback">Rollback</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer  -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Load shared loader -->
+  <script type="module" src="../../shared/js/loadComponents.js"></script>
+
+  <!-- Page JS -->
+  <script src="./admin-version-history.js"></script>
+</body>
+</html>

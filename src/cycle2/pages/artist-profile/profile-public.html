@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Artist Public Profile</title>
+
+  <!-- Global styles -->
+  <link rel="stylesheet" href="../../shared/css/reset.css">
+  <link rel="stylesheet" href="../../shared/css/variables.css">
+  <link rel="stylesheet" href="../../shared/css/typography.css">
+  <link rel="stylesheet" href="../../shared/css/utilities.css">
+
+  <!-- Components -->
+  <link rel="stylesheet" href="../../components/navbar/navbar.css">
+  <link rel="stylesheet" href="../../components/card/card.css">
+  <link rel="stylesheet" href="../../components/footer/footer.css">
+
+  <!-- Page -->
+  <link rel="stylesheet" href="./profile-public.css">
+</head>
+<body>
+  <!-- Navbar placeholder -->
+  <div id="navbar-placeholder"></div>
+
+  <main class="main" aria-labelledby="page-title">
+    <h1 id="page-title" class="sr-only">Artist Public Profile</h1>
+
+    <!-- Summary -->
+    <section class="summary summary--wide card">
+      <img src="" alt="Artist cover" class="profile-picture">
+      <div class="summary__body">
+        <h2 id="viewName"></h2>
+        <p id="viewBio" class="muted"></p>
+        <p><strong>Email:</strong> <span id="viewEmail">artist@example.com</span></p>
+        <p><strong>Mobile:</strong> <span id="viewPhone">0410 56* ***</span></p>
+        <p><strong>Address:</strong> <span id="viewAddress">63 Raglan Ave, Felixstow SA</span></p>
+      </div>
+    </section>
+
+    <!-- Artist Submissions -->
+    <section aria-labelledby="artist-submissions-title">
+      <h2 id="artist-submissions-title" class="section-title">Artist Submissions</h2>
+      <div class="cards-grid" role="list"></div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Loader for shared components -->
+  <script type="module" src="../../shared/js/loadComponents.js"></script>
+
+  <!-- Dynamic artist profile script -->
+<script>
+  // Get the artist ID from query param (e.g., ?id=1)
+  const params = new URLSearchParams(window.location.search);
+  const artistId = params.get('id');
+
+  fetch('../../shared/assets/artworks.json')
+    .then(res => res.json())
+    .then(artData => {
+      // Filter artworks by this artist ID
+      const artistArtworks = artData.filter(a => `${a.id}` === artistId || `${a.artistId}` === artistId);
+
+      if (!artistArtworks.length) {
+        console.warn('No artwork found for this artist.');
+        return;
+      }
+
+      const artist = artistArtworks[0];
+
+      // Populate artist profile
+      document.getElementById('viewName').textContent = artist.artist;
+      document.getElementById('viewBio').textContent = artist.artistDescription || '';
+      document.querySelector('.profile-picture').src = "/src/cycle2/shared/assets/avater.png" || 'https://placehold.co/800x400';
+
+      // Populate artist submissions
+      const submissionsContainer = document.querySelector('.cards-grid');
+      submissionsContainer.innerHTML = '';
+
+      artistArtworks.forEach(art => {
+        const card = document.createElement('article');
+        card.className = 'card card--submitted';
+        card.setAttribute('role', 'listitem');
+
+        card.innerHTML = `
+          <img src="${art.image || 'https://placehold.co/284x129'}" alt="Artwork preview" class="card__media" />
+          <div class="card__row">
+            <div class="card__text">
+              <h3 class="card__title">${art.title || 'Untitled'}</h3>
+              <p class="card__meta">${new Date(art.date).toLocaleDateString('en-AU', { year:'numeric', month:'long', day:'numeric' })}</p>
+              <button 
+                
+                type="button" 
+                onclick="window.location.href='/src/cycle2/pages/art-detail-page/art-detail-page.html?id=${encodeURIComponent(art.id)}'"
+                class="btn btn-primary btn-small"
+              >
+                View Details
+              </button>
+            </div>
+          </div>
+        `;
+        submissionsContainer.appendChild(card);
+      });
+    })
+    .catch(err => console.error('Error loading artworks.json:', err));
+</script>
+
+</body>
+</html>

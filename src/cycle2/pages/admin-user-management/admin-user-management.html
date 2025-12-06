@@ -1,0 +1,273 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin User Management</title>
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="../../shared/css/variables.css" />
+  <link rel="stylesheet" href="../../shared/css/reset.css" />
+  <link rel="stylesheet" href="../../shared/css/typography.css" />
+  <link rel="stylesheet" href="../../shared/css/utilities.css" />
+
+  <!-- Component CSS -->
+  <link rel="stylesheet" href="../../components/navbar/navbar.css" />
+  <link rel="stylesheet" href="../../components/footer/footer.css" />
+  <link rel="stylesheet" href="../../components/sidebar/sidebar.css" />
+
+  <!-- Page CSS -->
+  <link rel="stylesheet" href="./admin-user-management.css" />
+
+</head>
+
+<body class="dashboard-page">
+  <!-- Navbar -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- Sidebar -->
+  <div id="sidebar-placeholder"></div>
+  <main class="main">
+      <div class="admin-submissions-review-main-content">
+    <h1 class="admin-dashboard-title">Admin User Management</h1>
+    <div class="searchbar-wrapper">
+      <div class="search-bar">
+        <select class="search-select">
+          <option>Role</option>
+          <option>Artist</option>
+          <option>General Public</option>
+        </select>
+        <input type="text" class="search-input" placeholder="Search user...">
+        <button class="search-button">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <circle cx="11" cy="11" r="7" stroke-width="2"></circle>
+            <line x1="16.65" y1="16.65" x2="21" y2="21" stroke-width="2"></line>
+          </svg>
+        </button>
+      </div>
+      <button class="btn btn-primary button-submissions-review">+ Add user</button>
+    </div>
+
+
+
+    <!-- Table -->
+		<section class="section">
+			<div class="table-container">
+				<table class="table" id="artworks-table">
+					<thead>
+						<tr>
+							<th><input type="checkbox" /></th>
+						<th>Name</th>
+             <th>User ID</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Last Login</th>
+            <th>Actions</th>
+						</tr>
+					</thead>
+
+					<tbody>
+						<!-- Populated by JS -->
+					</tbody>
+				</table>
+			</div>
+		</section>
+
+ <!-- Table -->
+    <!-- <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+             <th>User ID</th>
+            <th>Role</th>
+            <th>Status</th>
+            <th>Last Login</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <div class="user-info">
+                <img src="./user-1.svg" alt="User">
+                <div>
+                  <strong>Musharof Chowdhury</strong>
+                  <span>musharof@example.com</span>
+                </div>
+              </div>
+            </td>
+            <td>15</td>
+             <td><span class="tag artist">Artist</span></td>
+             <td>Active</td>
+            <td>dd/mm/yyyy</td>
+           <td><u class="action-edit">Edit</u> | <u class="action-delete">Delete</u></td>
+          </tr>
+          <tr>
+            <td>
+              <div class="user-info">
+                <img src="./user-2.svg" alt="User">
+                <div>
+                  <strong>Alex Semuyel</strong>
+                  <span>alex.semuel@example.com</span>
+                </div>
+              </div>
+            </td>
+            <td>42</td>
+           <td><span class="tag general">General Public</span></td>
+           <td>Deactivated</td>
+            <td>dd/mm/yyyy</td>
+            <td><u class="action-edit">Edit</u> | <u class="action-delete">Delete</u></td>
+          </tr>
+        </tbody>
+      </table>
+    </div> -->
+
+  </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+
+  <!-- JS -->
+  <script type="module" src="../../shared/js/loadComponents.js"></script>
+  <script type="module" src="./admin-user-management.js"></script>
+
+</body>
+
+</html>
+
+<!-- #-# START COMMENT BLOCK #-#
+AI Tool used
+kara0268's Link 1 and Link 2
+Provided efficiency in repetitive tasks
+#-# END COMMENT BLOCK #-# -->
+
+<!--
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <title>Admin Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="./admin-dashboard.css" />
+</head>
+
+<body>
+  <header class="site-header-figma">
+    <div class="header">
+      <a href="index.html" class="logo-figma logo">
+        <img src="./logo.svg" alt="Indigenous Art Atlas" />
+      </a>
+
+      <nav id="nav-bar" class="nav" aria-label="NavBar">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="artists.html">Artists</a></li>
+          <li><a href="guidelines.html">Guidelines</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" class="login-link">Login</a>
+        <a href="submit-artwork.html" class="btn-submit">Submit an Artwork</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="search-bar">
+    <select class="search-select">
+      <option>Submitted</option>
+      <option>Drafts</option>
+      <option>Archived</option>
+    </select>
+    <input type="text" class="search-input" placeholder="Search">
+    <button class="search-button">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <circle cx="11" cy="11" r="7" stroke-width="2"></circle>
+        <line x1="16.65" y1="16.65" x2="21" y2="21" stroke-width="2"></line>
+      </svg>
+    </button>
+  </div>
+
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>User No.</th>
+          <th>Created By</th>
+          <th>No. of Arts Submitted</th>
+          <th>Role</th>
+          <th>Total Users: 2</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            <div class="user-info">
+              <img src="./user-1.svg" alt="User">
+              <div>
+                <strong>Musharof Chowdhury</strong>
+                <span>musharof@example.com</span>
+              </div>
+            </div>
+          </td>
+          <td>1</td>
+          <td>dd/mm/yyyy</td>
+          <td>10</td>
+          <td><span class="tag artist">Artist</span></td>
+          <td><input type="checkbox"></td>
+        </tr>
+        <tr>
+          <td>
+            <div class="user-info">
+              <img src="./user-2.svg" alt="User">
+              <div>
+                <strong>Alex Semuyel</strong>
+                <span>alex.semuel@example.com</span>
+              </div>
+            </div>
+          </td>
+          <td>2</td>
+          <td>dd/mm/yyyy</td>
+          <td>20</td>
+          <td><span class="tag general">General Public</span></td>
+          <td><input type="checkbox"></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="button-container">
+    <button class="btn btn-green">Accept All</button>
+    <button class="btn btn-orange">Suspend All</button>
+    <button class="btn btn-red">Delete All</button>
+  </div>
+
+  <footer>
+    <div class="footer-left">
+      <img src="./logo.svg" alt="Indigenous Art Atlas Logo">
+      <p>Copyright 2025 © Human Factor 2025</p>
+    </div>
+    <div class="footer-right">
+      <h4>Quick Links</h4>
+      <div class="footer-links">
+        <a href="#">Home</a>
+        <a href="#">About Us</a>
+        <a href="#">Browse Gallery</a>
+        <a href="#">Browse Artists</a>
+        <a href="#">Guidelines</a>
+        <a href="#">Contact Us</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
+-->

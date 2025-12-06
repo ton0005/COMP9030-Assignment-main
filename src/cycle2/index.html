@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Submissions Review</title>
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="../cycle2/shared/css/variables.css" />
+    <link rel="stylesheet" href="../cycle2/shared/css/reset.css" />
+    <link rel="stylesheet" href="../cycle2/shared/css/typography.css" />
+    <link rel="stylesheet" href="../cycle2/shared/css/utilities.css" />
+
+    <!-- Component CSS -->
+    <link rel="stylesheet" href="../cycle2/components/navbar/navbar.css" />
+    <link rel="stylesheet" href="../cycle2/components/footer/footer.css" />
+
+    <!-- Page CSS -->
+    <link rel="stylesheet" href="../cycle2/pages/home/home.css" />
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+
+
+<body>
+    <!-- Navigation Header -->
+    <div id="navbar-placeholder"></div>
+
+    <main class="main">
+      <section id="hero" class="section active">
+        <div class="hero hero-bg">
+          <div class="hero-content">
+            <h1>Welcome to the Indigenous Art Atlas</h1>
+            <p>
+              Discover indigenous art from around the world with respect and cultural sensitivity. Our
+              platform provides approved art entries and has traditional and cultural knowledge.
+            </p>
+
+            <!-- Search with autocomplete -->
+            <div class="search-wrapper">
+              <div class="search-input-box">
+                <input 
+                  type="text" 
+                  id="search-input" 
+                  placeholder="Search artist, artwork, or place..."
+                  autocomplete="off" 
+                />
+                <button class="icon-button" aria-label="Search" type="button">
+                  <svg 
+                    class="icon icon-search" 
+                    xmlns="http://www.w3.org/2000/svg" 
+                    fill="none" 
+                    viewBox="0 0 24 24" 
+                    stroke="currentColor"
+                  >
+                    <circle cx="11" cy="11" r="8" stroke-width="2" />
+                    <line x1="21" y1="21" x2="16.65" y2="16.65" stroke-width="2" />
+                  </svg>
+                </button>
+              </div>
+              <ul id="autocomplete-list"></ul>
+            </div>
+
+            <!-- Browse Arts Button -->
+            <div style="margin-top: 24px;">
+              <a href="../cycle2/pages/browse-art-list/browse-art-list.html" class="btn btn-hero btn-large">
+                Browse Arts
+              </a>
+            </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive Map -->
+      <section id="intractive-map" class="section active">
+          <!-- Map -->
+          <div class="map-section">
+              <h2>Art Location Map</h2>
+              <div class="map-wrapper">
+          <div class="map-controls">
+            <div id="map-layer-control"></div>
+            <div id="map-legend"></div>
+          </div>
+          <div id="map"></div>
+        </div>	
+          </div>
+      </section>
+
+      <!-- Featured Arts -->
+      <section id="featured-art" class="section active">
+            <div class="featured-section">
+                <h2>Recently Added and Featured Art</h2>
+                <div class="art-grid" id="featuredArt">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+      </section>
+    </main>
+    
+    <!-- Footer -->
+    <div id="footer-placeholder"></div>
+
+    <!-- Leaflet.js JavaScript -->
+    <script type="module" src="../cycle2/shared/js/loadComponents.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="../cycle2/pages/home/home.js"></script>
+  </body>
+</html>

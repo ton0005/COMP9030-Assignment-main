@@ -1,0 +1,120 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --text: #555657;
+  --title: #9aa4b2;
+  --radius: 10px;
+  --max-width: 1300px;
+  --gap: 1rem;
+  --panel: #ffffff;
+}
+
+body {
+  font-family: Tahoma, Verdana, sans-serif;
+  color: var(--text);
+  background-color: #f5f5f5;
+}
+
+/* Main Content */
+.admin-dashboard-main-content {
+  margin-top: 80px;
+  padding: 1.5rem;
+  max-width: var(--max-width);
+  margin-inline: auto;
+}
+
+.admin-dashboard-grid-content {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: var(--gap);
+  margin-block: 1rem 1.25rem;
+}
+
+.admin-dashboard-title {
+  font-size: clamp(20px, 2.2vw, 28px);
+  font-weight: 800;
+  margin: 0 0 1rem;
+}
+
+/* Statistics */
+.box {
+  background: var(--panel);
+  border: 1px solid #e1e8ed;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  min-height: 96px;
+  grid-column: span 3;
+}
+
+.box-title {
+  margin: 0 0 .4rem;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--title);
+}
+
+.box-value {
+  font-size: clamp(22px, 2.6vw, 34px);
+  font-weight: 800;
+  letter-spacing: .02em;
+}
+
+/* Charts */
+.chart {
+  grid-column: 1 / -1;
+  min-height: 320px;
+}
+
+.chart-inside {
+  grid-column: span 6;
+  min-height: 260px;
+}
+
+.chart-lines {
+  height: 100%;
+  border: 1px dashed #c5c5c5;
+  border-radius: calc(var(--radius) - 6px);
+  display: grid;
+  place-items: center;
+  color: #c5c5c5;
+  font-size: 13px;
+  background:
+    linear-gradient(transparent 24px, #c5c5c5 24px),
+    linear-gradient(90deg, transparent 24px, #c5c5c5 24px);
+  background-size: 100% 24px, 24px 100%;
+}
+
+/* Responsive Layout */
+@media (max-width: 1200px) {
+  .box {
+    grid-column: span 4;
+  }
+
+  .chart-inside {
+    grid-column: span 12;
+  }
+}
+
+@media (max-width: 900px) {
+  .box {
+    grid-column: span 6;
+  }
+}
+
+@media (max-width: 620px) {
+  .box {
+    grid-column: span 12;
+  }
+}
+
+/* #-# START COMMENT BLOCK #-#
+AI Tool used
+kara0268's Link 1 and Link 2
+Provided efficiency in repetitive tasks
+#-# END COMMENT BLOCK #-# */

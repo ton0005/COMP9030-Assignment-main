@@ -1,0 +1,44 @@
+.artwork-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.artwork-form input[type="text"],
+.artwork-form input[type="email"],
+.artwork-form select,
+.artwork-form textarea {
+    width: 100%;
+    border: 1px solid var(--border-secondary);
+    border-radius: var(--radius);
+    padding: 10px 12px;
+    font-size: 16px;
+    background: #fff;
+}
+
+.artwork-form textarea:focus,
+.artwork-form input[type="text"]:focus,
+.artwork-form input[type="email"]:focus,
+.artwork-form select:focus {
+    border-color: var(--primary);
+    outline: none;
+    box-shadow: 0 0 0 4px rgba(50, 78, 216, 0.06);
+}
+
+.artwork-form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.artwork-form .input-information {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+.artwork-form .form-actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

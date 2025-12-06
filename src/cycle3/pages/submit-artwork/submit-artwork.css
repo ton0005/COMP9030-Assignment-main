@@ -1,0 +1,333 @@
+/* ===== FORM WRAPPER ===== */
+.artwork-form {
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  background: #fff;
+  padding: 20px;
+}
+
+/* Labels */
+.artwork-form label {
+  text-transform: uppercase;
+  font-weight: 600;
+  font-size: 16px;
+  color: var(--text);
+  display: block;
+  margin-bottom: -15px;
+}
+.artwork-form .required {
+  color: var(--primary);
+  margin-left: 2px;
+}
+
+/* Inputs & Textareas */
+.artwork-form input[type="text"],
+.artwork-form select,
+.artwork-form textarea {
+  width: 100%;
+  border: 1px solid var(--border-secondary);
+  border-radius: var(--radius);
+  padding: 10px 12px;
+  font-size: 16px;
+  background: #fff;
+  transition: border-color 0.2s;
+}
+.artwork-form input:focus,
+.artwork-form select:focus,
+.artwork-form textarea:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+.artwork-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+/* ===== IMAGE UPLOAD ===== */
+.image-uploader {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  background: #fafafa;
+  text-align: center;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+  position: relative;
+  margin-top: 25px;
+}
+.image-uploader.dragover {
+  border-color: var(--primary);
+  background: #f3f4f6;
+}
+.image-uploader input {
+  display: none;
+}
+.image-uploader .browse-text {
+  color: var(--primary);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+#add-image{
+  margin-top: 20px;
+}
+
+/* Preview grid */
+.image-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
+}
+.preview-item {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.preview-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.preview-item button {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  background: rgba(0,0,0,0.6);
+  border: none;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 6px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.preview-item button:hover {
+  background: rgba(0,0,0,0.8);
+}
+
+
+/* ===== ARTIST INFO ===== */
+.artist-info {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.artist-info label {
+  font-weight: 400;
+}
+
+/* ===== MAP ===== */
+#interactive-map {
+  width: 100%;
+  height: 300px;
+  border: 1px solid var(--border-secondary);
+  border-radius: var(--radius);
+  background: #f9f9f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+}
+
+/* ===== MENU ICON ===== */
+.menu-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  align-self: flex-start;
+  margin-bottom: 16px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 760px) {
+  .form-actions {
+    flex-direction: column;
+  }
+}
+
+/* Style disabled fields */
+input:disabled, 
+textarea:disabled, 
+select:disabled {
+  background-color: #f3f4f6; /* Light gray background */
+  color: #6b7280; /* Gray text */
+  border: 1px solid #d1d5db; /* Softer border */
+  cursor: not-allowed; /* Show not-allowed cursor */
+  opacity: 0.8;
+}
+
+/* Artist Information Radio Buttons */
+.artist-radio-group {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.input-information{
+  margin-top: 20px;
+}
+.radio-block{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  padding: 20px;
+  height: 80px;
+  width: 100%;
+}
+
+.radio-title{
+  display: flex !important;
+  justify-content: right !important;
+  align-items: center !important;
+  font-weight: 600 !important;
+}
+
+.radio-description{
+  display: flex;
+  margin: 0;
+  justify-content: right;
+}
+
+.radio-label{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: right;
+}
+
+.artist-radio-group label {
+  display: flex;
+  align-items: center;
+  padding: 10px 16px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  background-color: #fff;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.artist-radio-group input[type="radio"] {
+  display: none; /* hide default radio */
+}
+
+.artist-radio-group input[type="radio"]:checked + span {
+  background-color: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+  border-radius: var(--radius);
+  padding: 10px 16px;
+}
+
+.artist-radio-group label span {
+  display: inline-block;
+  width: 100%;
+}
+
+/* Action Buttons Container */
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Save & Submit and Save Draft on right */
+.form-actions-right {
+  display: flex;
+  gap: 12px;
+}
+
+/* Button Styles (following utilities.css) */
+.btn-cancel {
+  background-color: #f3f4f6;
+  color: #111827;
+  border: 1px solid #d1d5db;
+  padding: 10px 20px;
+  border-radius: var(--radius);
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.btn-cancel:hover {
+  background-color: #e5e7eb;
+}
+
+.btn-save-draft {
+  background-color: #6b7280;
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.btn-save-draft:hover {
+  background-color: #4b5563;
+}
+
+/* Save & Submit button inherits your existing btn-primary */
+
+#art-map {
+  width: 100%;
+  border-radius: var(--radius);
+  cursor: grab;
+}
+
+#art-map:active {
+  cursor: grabbing;
+}
+
+@media (max-width: 575.98px) {
+.artwork-form {
+    padding: 0;
+}
+.form-actions-right {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+}
+
+@media (max-width: 780px){
+  .artist-info {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .radio-title{
+    font-size: 14px !important;
+  }
+
+  .radio-description{
+    font-size: 12px;
+  }
+}
+
+/* #-# START COMMENT BLOCK #-#
+AI Tool used
+dima0050's Link 1
+Provided efficiency in repetitive tasks
+#-# END COMMENT BLOCK #-# */

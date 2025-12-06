@@ -1,0 +1,229 @@
+
+/* Buttons */
+.btn, .btn-small {
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-small { padding: 8px 16px; font-size: 14px; }
+.btn-small.btn-edit { background-color: var(--primary); color: #fff; }
+.btn-small.btn-edit:hover { background-color: #273bb5; }
+.btn-small.btn-delete { background-color: #9F3427; color: #fff; }
+.btn-small.btn-delete:hover { background-color: #7a271f; }
+
+/* Label above dropdown */
+.filter-dropdown {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 150px;
+}
+
+.dropdown-label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  color: var(--text);
+}
+
+/* Keep previous styles for selected box and options */
+.filter-selected {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--input-height);
+  padding: 0 12px;
+  background: #fff;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.filter-selected span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.filter-options {
+  display: none;
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+.filter-options li {
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.filter-options li:hover {
+  background: var(--bg-light);
+}
+
+/* Flex layout for search + filters */
+.search-bar-wrapper {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: flex-end; /* aligns search bar and filter dropdowns nicely */
+}
+
+.search-input-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  height: var(--input-height);
+  background: #fff;
+}
+
+.search-input-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0 12px;
+  font-size: 16px;
+}
+.icon-button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+}
+
+/* Table */
+.table-container {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+.table th, .table td {
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  font-size: 16px;
+  color: var(--text);
+}
+.table th { background: var(--bg-light); font-weight: 600; }
+.table tr:hover { background: #f3f4f6; }
+
+.table-artwork {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  margin-right: 12px;
+  vertical-align: middle;
+  border-radius: 4px;
+}
+.name-with-avatar { display: flex; align-items: center; }
+
+.artwork-actions {  gap: 12px; }
+
+/* Status badges */
+.status {
+  padding: 4px 12px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #fff;
+  display: inline-block;
+  text-align: center;
+}
+.status.approved { background-color: #DAF8E6; color: #047857; }
+.status.pending { background-color: #FEF3C7; color: #B45309; }
+.status.rejected { background-color: #FEE2E2; color: #B91C1C; }
+
+/* Responsive */
+@media (max-width: 760px) {
+  .search-bar-wrapper { flex-direction: column; width: 100%; gap: 12px; }
+  .filter-dropdown, .search-input-box { width: 100%; }
+  .table { min-width: 100%; }
+  .artwork-form {
+    padding: 0;
+  }
+.search-input-box input {
+    height: 48px;
+    border-radius: 10px;
+}
+.table-container {
+    margin-top: 20px;
+}
+
+  /* Hide all columns except Artwork (2nd column) and Actions (last column) */
+  /* Show only the first, artwork (2nd), and actions (last) columns */
+  #artworks-table {
+    table-layout: fixed; /* allows consistent column widths */
+    width: 100%;
+  }
+
+  /* Only show needed columns */
+  #artworks-table thead th:not(:nth-child(1)):not(:nth-child(2)):not(:last-child),
+  #artworks-table tbody td:not(:nth-child(1)):not(:nth-child(2)):not(:last-child) {
+    display: none; /* keep header cells as table-cell */
+  }
+
+  /* Set fixed widths for visible columns */
+  #artworks-table thead th:nth-child(1),
+  #artworks-table tbody td:nth-child(1) {
+    width: 40px; /* checkbox column */
+  }
+
+  #artworks-table thead th:nth-child(2),
+  #artworks-table tbody td:nth-child(2) {
+    width: auto; /* artwork + title column */
+  }
+
+  #artworks-table thead th:last-child,
+  #artworks-table tbody td:last-child {
+    width: 120px; /* action buttons */
+  }
+
+  /* Use normal table layout instead of flex for rows */
+  #artworks-table tbody tr {
+    display: table-row;
+  }
+
+  #artworks-table tbody td {
+    display: table-cell;
+  }
+
+  
+  #artworks-table tbody td:last-child {
+    flex: 0 0 120px; /* actions */
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* #-# START COMMENT BLOCK #-#
+AI Tool used
+dima0050's Link 1 of cycle2
+Provided assistance in styling with CSS
+#-# END COMMENT BLOCK #-# */

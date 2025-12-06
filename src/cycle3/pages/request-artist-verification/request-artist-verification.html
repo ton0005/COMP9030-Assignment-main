@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Request Artist Verification</title>
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="../../shared/css/variables.css" />
+    <link rel="stylesheet" href="../../shared/css/reset.css" />
+    <link rel="stylesheet" href="../../shared/css/typography.css" />
+    <link rel="stylesheet" href="../../shared/css/utilities.css" />
+
+    <!-- Component CSS -->
+    <link rel="stylesheet" href="../../components/navbar/navbar.css" />
+    <link rel="stylesheet" href="../../components/footer/footer.css" />
+    <link rel="stylesheet" href="../../components/sidebar/sidebar.css" />
+
+    <!-- Page CSS -->
+    <link rel="stylesheet" href="./request-artist-verification.css" />
+</head>
+<body class="dashboard-page">
+    <!-- Navbar -->
+    <div id="navbar-placeholder"></div>
+
+    <!-- Sidebar -->
+    <div id="sidebar-placeholder"></div>
+
+    <main class="main padding">
+        <h1>Request Artist Verification</h1>
+
+        <form id="artist-verification-form" class="artwork-form">
+            <h3>Artist Verification Details</h3>
+
+            <!-- Biography -->
+            <label for="bio">Artist Biography <span class="required">*</span></label>
+            <textarea
+                id="bio"
+                name="bio"
+                placeholder="Tell us about yourself"
+                maxlength="2000"
+                required
+            ></textarea>
+
+            <!-- Portfolio Links -->
+            <label for="portfolio">Portfolio Links (Optional)</label>
+            <input
+                type="text"
+                id="portfolio"
+                name="portfolio"
+                placeholder="http://example.com"
+            />
+
+            <hr class="info-pages-divider">
+
+            <!-- Contact Information -->
+            <h3>Contact Information</h3>
+            <label for="contact">Contact Email <span class="required">*</span></label>
+            <input
+                type="email"
+                id="contact"
+                name="contact"
+                placeholder="you@example.com"
+                required
+            />
+
+            <label for="phone">Phone Number (Optional)</label>
+            <input
+                type="text"
+                id="phone"
+                name="phone"
+                placeholder="+1 (555) 123-4567"
+            />
+
+            <hr class="info-pages-divider">
+
+            <!-- Submit / Cancel Buttons -->
+            <div class="form-actions">
+                <button type="button" class="btn-cancel" id="cancel">Cancel</button>
+                <div class="form-actions-right">
+                    <button type="submit" class="btn btn-primary">Submit Request</button>
+                </div>
+            </div>
+        </form>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <!-- JS -->
+    <script type="module" src="../../shared/js/loadComponents.js"></script>
+    <script type="module" src="./request-artist-verification.js"></script>
+</body>
+</html>
+

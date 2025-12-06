@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Artwork detail</title>
+    <!--
+      art-detail-page: single-artwork detail view.
+      - Loads shared CSS + component CSS (navbar/footer) then page CSS.
+      - Page script (`art-detail-page.js`) reads and writes specific DOM
+        hooks documented inline below (IDs and classes). See JS for
+        behaviour: gallery, map, and artist-card interactions.
+    -->
+    <link rel="stylesheet" href="../../shared/css/variables.css" />
+    <link rel="stylesheet" href="../../shared/css/reset.css" />
+    <link rel="stylesheet" href="../../shared/css/typography.css" />
+    <link rel="stylesheet" href="../../shared/css/utilities.css" />
+
+    <link rel="stylesheet" href="../../components/navbar/navbar.css" />
+    <link rel="stylesheet" href="../../components/footer/footer.css" />
+
+    <link rel="stylesheet" href="art-detail-page.css" />
+  </head>
+  <body>
+    <div id="navbar-placeholder" class="navbar"></div>
+    <header class="page-header">
+      <div class="container">
+        <a
+          class="back-to-gallery"
+          href="../browse-art-list/browse-art-list.php"
+          >← Back to gallery</a
+        >
+        <h2 class="site-title">Artwork Name</h2>
+      </div>
+    </header>
+    <main class="container art-page">
+      <section class="content">
+        <article class="gallery">
+          <div class="gallery-stage">
+            <button class="gallery-nav prev" aria-label="Previous image">
+              ‹
+            </button>
+            <img
+              class="gallery-image"
+              src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="
+              alt="Artwork view"
+            />
+            <button class="gallery-nav next" aria-label="Next image">›</button>
+          </div>
+          <!-- Populated by the gallery script: small buttons representing each
+      image. Dots are given aria-labels and the container is
+      aria-hidden to avoid redundant announcements. -->
+          <div class="gallery-dots" aria-hidden="true"></div>
+        </article>
+
+        <div class="desc-artist">
+          <article class="description">
+            <h3>Description</h3>
+            <div>
+              <p class="desc-text" id="descText"></p>
+            </div>
+            <div class="artwork-details">
+              <dl>
+                <div class="row">
+                  <dt>Art type</dt>
+                  <dd id="artType">Painting</dd>
+                </div>
+                <div class="row">
+                  <dt>Estimated period</dt>
+                  <dd id="estimatedPeriod">Contemporary (c. 2024)</dd>
+                </div>
+                <div class="row">
+                  <dt>Condition notes</dt>
+                  <dd id="conditionNotes">Good — minor surface wear</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
+
+          <div class="artist-card-wrapper">
+            <div class="artist-card">
+              <img
+                class="avatar"
+                src="../../shared/assets/avater.png"
+                alt="Artist avatar"
+              />
+              <div class="artist-info">
+                <h4 class="artist-name">Artist</h4>
+                <p class="muted artist-location">
+                  2899 Smarty Creek Rd<br />New York, NY 10013
+                </p>
+                <div class="artist-actions">
+                  <button
+                    type="button"
+                    class="btn btn-primary"
+                    id="viewProfile"
+                    aria-label="View artist profile"
+                  >
+                    View Profile
+                  </button>
+                </div>
+              </div>
+              <p class="bio">
+                Kaya Johnson is a contemporary Kaurna artist from South
+                Australia, whose paintings reflect her deep connection to
+                Country and cultural heritage. Her work combines traditional
+                stories with modern techniques, exploring themes of resilience,
+                identity, and belonging.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <article class="location">
+          <h3>Location</h3>
+          <!-- Map placeholder: `data-lat` and `data-lng` are read by
+               `art-detail-page.js`. The script tries to load Leaflet
+               dynamically and render a marker at these coordinates. -->
+          <div
+            id="map"
+            class="map"
+            data-lat="-33.8688"
+            data-lng="151.2093"
+            aria-label="Map showing artwork location"
+          ></div>
+        </article>
+      </section>
+    </main>
+
+    <div id="footer-placeholder" class="footer"></div>
+    <script type="module" src="../../shared/js/loadComponents.js"></script>
+    <script src="art-detail-page.js"></script>
+    <script>
+      (function ensureFooterLogo() {
+        const logoPath = "/src/cycle3/shared/assets/logo.webp";
+        function setLogo() {
+          const footer = document.getElementById("footer-placeholder");
+          if (!footer) return false;
+          // Find existing img
+          let img = footer.querySelector("img.footer__logo");
+          if (img) {
+            img.src = logoPath;
+            img.style.display = "";
+            return true;
+          }
+          const branding = footer.querySelector(".footer__branding") || footer;
+          img = document.createElement("img");
+          img.className = "footer__logo";
+          img.alt = "Logo";
+          img.src = logoPath;
+          branding.insertBefore(img, branding.firstChild);
+          return true;
+        }
+
+        let tries = 0;
+        const max = 30;
+        const id = setInterval(() => {
+          tries++;
+          if (setLogo() || tries >= max) clearInterval(id);
+        }, 150);
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+.field-label {
+  display: block;
+  margin: 8px 0 6px;
+  font-weight: 500;
+}
+
+.textarea-wrap {
+  line-height: 1.5;
+  min-height: 200px;
+  flex: auto;
+  align-items: center;
+}
+.textarea-wrap textarea {
+  
+  line-height: 1.5;
+  width: 100%;
+  min-height: 200px;
+  padding: 16px 16px;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  outline: 0;
+  resize: vertical;
+  font-size: 16px;
+  overflow-y: auto;
+  direction: ltr;
+}
+
+.help-row {
+  margin-top: 6px;
+  color: var(--text-muted);
+}

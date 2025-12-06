@@ -1,0 +1,69 @@
+.footer {
+  background: #fff;
+  border-top: 1px solid #eee;
+  padding: 40px 0;
+  height: var(--footer-height);
+}
+.footer__container {
+  max-width: var(--container-width);
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0 24px;
+}
+.footer__branding { max-width: 300px; }
+.footer__logo { height: 50px; }
+.footer__copy { margin-top: 12px; font-size: 14px; color: var(--text-muted); }
+.footer__title { font-size: 18px; font-weight: 600; margin-bottom: 12px; }
+.footer__links { display: flex; flex-wrap: wrap; gap: 16px 24px; }
+.footer__links a { text-decoration: none; font-size: 14px; color: var(--text-muted); transition: color 0.2s; }
+.footer__links a:hover { color: var(--text); }
+
+/* =========================
+   MEDIA QUERY TEMPLATE
+   ========================= */
+
+/* Extra small devices (portrait phones, <576px) */
+@media (max-width: 575.98px) {
+  .footer__container {
+    flex-direction: column;
+  }
+  .footer__links { flex-direction: column;}
+  .footer__branding { margin-bottom: 50px; }
+}
+
+/* Small devices (landscape phones, ≥576px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  /* styles here */
+}
+
+/* Medium devices (tablets, ≥768px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+    .footer__container {
+    flex-direction: column;
+  }
+  .footer__links { flex-direction: column;}
+  .footer__branding { margin-bottom: 50px; }
+}
+
+/* Large devices (desktops, ≥992px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  /* styles here */
+}
+
+/* Extra large devices (large desktops, ≥1200px) */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  /* styles here */
+}
+
+/* Extra extra large devices (very large screens, ≥1400px) */
+@media (min-width: 1400px) {
+  /* styles here */
+}
+
+/* #-# START COMMENT BLOCK #-#
+AI Tool used
+dima0050's Link 2
+Provided efficiency in repetitive tasks
+#-# END COMMENT BLOCK #-# */

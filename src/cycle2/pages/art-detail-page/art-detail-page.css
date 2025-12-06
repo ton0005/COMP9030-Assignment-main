@@ -1,0 +1,142 @@
+
+.container{max-width: var(--container-width);margin:0 auto;padding:0 20px}
+
+
+.container{padding-top: calc(var(--navbar-height, 80px) - px);}
+
+.navbar__container,
+.footer__container {
+	max-width: var(--container-width);
+	margin: 0 auto;
+	padding: 0 24px; 
+}
+.page-header{border-bottom:1px solid #fffefe}
+.site-title{font-size:18px;margin:4px 0 0 0}
+.art-page{display:grid;grid-template-columns:1fr;gap:28px;padding-top:18px}
+.content{padding-right:10px}
+.gallery{margin-bottom:18px}
+.gallery-stage{
+	position:relative;
+	border:1px solid #ffffff;
+	padding:20px;
+	min-height:360px;
+	/* Use row flex layout so the nav buttons flow beside the image. When
+		 the image's max-width reduces, the previous button will be pushed
+		 inward (appear 'collapsed' against the image) rather than remaining
+		 at the stage edge. */
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	gap:12px;
+	background:transparent;
+}
+.gallery-image{
+	/* Reserve space for the nav buttons so the image will shrink first
+		 and push the nav buttons inward. The calc value allows room for two
+		 ~40px controls plus gap. */
+	max-width: calc(100% - 96px);
+	max-height:550px;
+	display:block;
+}
+.gallery-nav{
+	/* Make nav buttons participate in flow instead of absolute overlay
+		 so they move with the image width. */
+	position:static;
+	top:auto;
+	transform:none;
+	background:transparent;
+	border:0;
+	font-size:32px;
+	color:var(--muted);
+	cursor:pointer;
+	padding:8px;
+}
+.gallery-nav.prev{ left: auto; }
+.gallery-nav.next{ right: auto; }
+
+/* On small screens revert to absolute overlay so touch targets remain
+	 large and the controls float over the image. */
+@media (max-width: 720px) {
+	.gallery-stage{ display:block; }
+	.gallery-image{ max-width:100%; }
+	.gallery-nav{ position:absolute; top:50%; transform:translateY(-50%); }
+	.gallery-nav.prev{ left:8px }
+	.gallery-nav.next{ right:8px }
+}
+.gallery-dots{display:flex;gap:8px;justify-content:center;margin-top:8px}
+.description h2{margin-top:0}
+.desc-text{max-height:6.6em;overflow:hidden;transition:max-height .25s}
+.desc-text.collapsed{max-height:6.0em}
+.desc-text.expanded{max-height:400px}
+.artwork-details{margin-top:18px}
+.artwork-details dl .row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed #eee}
+.map{height:320px;background:transparent;border:none;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.location { margin-top: 28px; }
+.desc-artist{display:grid;grid-template-columns:1fr 450px;gap:32px;align-items:stretch;margin-top:12px}
+.artist-card-wrapper{display:block}
+.sidebar{display:none}
+.muted{color:var(--muted);font-size:13px}
+.muted{color:var(--muted);font-size:13px}
+
+.artist-card{
+	display:grid;
+	grid-template-columns:84px 1fr;
+	gap:16px;
+	align-items:start; /* allow avatar and info to align at top */
+	padding:14px;
+	border:1px solid #eee;
+	border-radius:var(--radius);
+	background: #fff;
+	height:100%; /* fill the grid cell vertically */
+}
+.artist-card .avatar{
+	width:84px;
+	height:84px;
+	object-fit:cover;
+	border-radius:8px;
+	grid-column:1 / 2;
+}
+.artist-info{display:flex;flex-direction:column;grid-column:2 / 3}
+.artist-card .bio{grid-column:1 / -1;grid-row:2 / 3;margin-top:8px}
+.artist-name{margin:0 0 6px 0}
+.artist-location{margin:0 0 8px 0}
+.artist-actions{display:flex;gap:8px;margin-top:auto}
+
+.btn-outline{
+	background: transparent;
+	border:1px solid var(--muted, #ccc);
+	color:var(--muted, #333);
+}
+.btn-outline.active{
+	background: var(--primary);
+	color:#fff;
+	border-color: var(--primary);
+}
+
+
+@media(max-width:980px){
+	.desc-artist{grid-template-columns:1fr;gap:12px}
+	.artist-card{grid-template-columns:1fr;}
+}
+
+#footer-placeholder.footer, .footer#footer-placeholder {
+	border-top: none;
+}
+
+.back-to-gallery{
+	display:inline-block;
+	margin-top: 16px;
+	margin-bottom:4px;
+	color:var(--muted);
+	text-decoration:none;
+	font-size:0.95rem;
+}
+.back-to-gallery:hover{ text-decoration:underline; color:var(--text); }
+
+@media (min-width: 720px) {
+	.back-to-gallery{ display:block; margin-bottom:6px; position:relative; left:-20px; }
+}
+
+@media (max-width: 719px) {
+	.back-to-gallery{ display:block; margin-bottom:6px; }
+}

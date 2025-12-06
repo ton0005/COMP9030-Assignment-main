@@ -1,0 +1,138 @@
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+  position: relative;
+  width: 100%;
+}
+
+.login-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--bg-light);
+  height: 100%;
+}
+
+.login-page {
+  max-width: 400px;
+  width: 100%;
+  padding: 32px;
+  background: #fff;
+  border-radius: var(--radius);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.login-page h1 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.login-page p {
+  text-align: center;
+  margin-bottom: 24px;
+  color: var(--text-muted);
+}
+
+.login-page label {
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.login-page input {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: border-color 0.2s;
+}
+
+.login-page input:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+.error-msg {
+  color: var(--danger);
+  font-size: 14px;
+  margin-top: 8px;
+  text-align: center;
+}
+
+.image-container {
+  max-width: 120px;
+  margin: 0 auto 16px;
+  text-align: center;
+}
+
+.responsive-image {
+  width: 100%;
+  height: auto;
+}
+
+.login-btn{
+  display: flex;
+  width: 100%;
+}
+
+.password-wrapper .password-input {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.password-input input {
+  width: 100%;
+  padding-right: 44px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+}
+
+.toggle-password:focus {
+  outline: 2px solid rgba(50,78,216,0.12);
+  border-radius: 6px;
+}
+
+.icon-eye {
+  width: 20px;
+  height: 20px;
+}
+
+.forgot-password {
+  text-align: right !important;
+  margin-bottom: 16px;
+}
+
+.forgot-password a {
+  font-size: 13px;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+
+/* #-# START COMMENT BLOCK #-#
+AI Tool used
+dima0050's Link 1 of cycle2
+Gave a structure to start with
+#-# END COMMENT BLOCK #-# */

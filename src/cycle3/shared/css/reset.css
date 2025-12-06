@@ -1,0 +1,68 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font);
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: #fff;
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.main {
+  flex: 1;
+  padding: 2rem;
+  transition: margin-left 0.3s ease;
+    padding-top: calc(var(--navbar-height) + 25px);
+}
+
+/* =========================
+   MEDIA QUERY TEMPLATE
+   ========================= */
+
+/* Extra small devices (portrait phones, <576px) */
+@media (max-width: 575.98px) {
+  .main {
+    flex: 1;
+    padding: 0;
+    transition: margin-left 0.3s ease;
+    padding-top: calc(var(--navbar-height) - 10px);
+
+  }
+  .padding {
+  padding: 20px;
+      padding-top: calc(var(--navbar-height) + 25px);
+}
+}
+
+/* Small devices (landscape phones, ≥576px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  /* styles here */
+}
+
+/* Medium devices (tablets, ≥768px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  
+}
+
+/* Large devices (desktops, ≥992px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  /* styles here */
+}
+
+/* Extra large devices (large desktops, ≥1200px) */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+  /* styles here */
+}
+
+/* Extra extra large devices (very large screens, ≥1400px) */
+@media (min-width: 1400px) {
+  /* styles here */
+}

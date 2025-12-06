@@ -1,0 +1,399 @@
+48a7c90,Ton Thi Thanh Truc,12 minutes ago,Merge pull request #116 from dima0050/docs/kara0268/issue-logs
+d5dc489,kara0268,16 minutes ago,docs(cycle4): remove white spaces from images for a better appearance
+43c68e8,kara0268,30 minutes ago,docs(usability-test-report): add test form image to report findings from user testing
+7f7e21a,kara0268,54 minutes ago,docs(usability-test-report): update identified issues and proposed fixes from user feedback
+d92123c,kara0268,86 minutes ago,Merge pull request #115 from dima0050/ton0005/cycle4
+b5a7632,Ton Thi Thanh Truc,88 minutes ago,docs (appendix): modify raw data table
+ced9a5a,Ton Thi Thanh Truc,89 minutes ago,docs (appendix): modify raw data table
+a634789,Ton Thi Thanh Truc,2 hours ago,Merge pull request #114 from dima0050/docs/kara0268/usability-issue-images
+9262a8e,kara0268,2 hours ago,docs(usability-test-report): add images for identified issues in usability testing
+538300d,kara0268,3 hours ago,Merge pull request #113 from dima0050/cycle4/docs
+5838084,Ton Thi Thanh Truc,3 hours ago,docs(appendix): remove duplicate parts
+9483c57,Ton Thi Thanh Truc,3 hours ago,docs(appendix): Add user's response
+1d48049,Ton Thi Thanh Truc,4 hours ago,Add imgs to appendix test form
+5fc3aff,Manzarul Islam,11 hours ago,Merge pull request #112 from dima0050/docs/kara0268/appendices-raw-data-tables
+bece2d0,kara0268,11 hours ago,docs(usability-test-report): add task completion status section with success rates and notes on minor issues
+bea046e,kara0268,11 hours ago,docs(usability-test-report): add System Usability Scale (SUS) raw responses and average score
+58a1008,kara0268,11 hours ago,docs(usability-test-report): add task completion and SEQ scores sections with participant data
+f14078c,kara0268,12 hours ago,docs(usability-test-report): add participant demographics summary table
+5b5eec0,Manzarul Islam,12 hours ago,Merge pull request #111 from dima0050/docs/kara0268/usability-analysis-and-recommendations-report
+6546e6d,kara0268,12 hours ago,docs(usability-test-report): add expected improvements for data integrity, user experience, and system alignment with industry standards
+5f74de2,kara0268,12 hours ago,docs(usability-test-report): add expected improvements for data integrity, user experience, and system alignment with industry standards
+f1ae095,kara0268,12 hours ago,docs(usability-test-report): add expected improvements for data integrity, user experience, and system alignment with industry standards
+59bb99a,kara0268,13 hours ago,docs(usability-test-report): add severity assessment table for usability issues
+aadeb7e,kara0268,14 hours ago,docs(usability-test-report): add root cause analysis for identified usability issues and their impact on data integrity and user satisfaction
+f3d99d6,kara0268,15 hours ago,docs(usability-test-report): update identified usability issues with detailed descriptions and recommendations
+6f0742a,kara0268,17 hours ago,docs(usability-test-report): add overview of findings and identified usability issues
+ba8d91c,dima0050,26 hours ago,Merge pull request #110 from dima0050/cycle4/ton0005/docs
+6313953,Ton Thi Thanh Truc,26 hours ago,docs (appendix): update scrip and usability test form
+fe8344f,Ton Thi Thanh Truc,27 hours ago,docs(usability-test-report): add user 5's comment
+629a8ef,Ton Thi Thanh Truc,27 hours ago,docs (usability-test-report): Update Observation table
+52903d5,Ton Thi Thanh Truc,27 hours ago,docs (usability-test-plan): update test scenarios
+c8d65bd,Ton Thi Thanh Truc,28 hours ago,docs (usability-test-plan): fix objectives
+5fb6264,Ton Thi Thanh Truc,28 hours ago,docs(usability-test-plan): Update test Environment and Tools
+d42c54e,Ton Thi Thanh Truc,28 hours ago,docs (usability-test-plan): Update target users/participants
+898fe7d,Ton Thi Thanh Truc,28 hours ago,docs(usability-test-plan): Update scope.
+656bbe3,Manzarul Islam,34 hours ago,Merge pull request #109 from dima0050/docs/dima0050/usability-test-plan
+8254c82,dima0050,34 hours ago,docs(usability-test-plan): Updated summary table of findings.
+eabcd33,dima0050,34 hours ago,docs(usability-test-plan): Updated Participant Comments
+a555dc0,dima0050,34 hours ago,docs(usability-test-plan): Added Section 2.3.2 System Usability Scale (SUS)
+5df4f00,dima0050,34 hours ago,docs(usability-test-plan): Added Section 2.3.1 Single Ease Question
+df5a3dc,dima0050,34 hours ago,docs(usability-test-plan): Updated Participant Demographics section
+84c2464,dima0050,34 hours ago,docs(usability-test-plan): Updated Test Session Overview
+31c7745,kara0268,2 days ago,Merge pull request #108 from dima0050/feat/usability-test-plan
+51dd379,Manzarul Islam,2 days ago,feat(usability-test-plan): modified plan
+7f51b64,Manzarul Islam,2 days ago,feat(usability-test-plan): pre-test questionnaire
+12ea144,Manzarul Islam,2 days ago,feat(usability-test-plan): added test schedule
+3424172,Manzarul Islam,2 days ago,feat(usability-test-plan): added roles & responsibilities
+67b1b56,Manzarul Islam,2 days ago,feat(usability-test-plan): added test procedure
+3a63f9f,Manzarul Islam,2 days ago,feat(usability-test-plan): addrd metrics & success criteria
+a187211,dima0050,2 days ago,Merge pull request #107 from dima0050/feat/usability-test-report-temp
+4b64650,Manzarul Islam,2 days ago,feat(usability-test-report-temp): added initial content/findings
+35ba0c7,Manzarul Islam,2 days ago,feat(usability-test-report-temp): prepared a usability test report structure
+f2c8434,dima0050,3 weeks ago,docs(cycle3-logs): Created recent logs
+10fc54c,kara0268,3 weeks ago,Merge pull request #106 from dima0050/fix/dima0050/navbar-fix
+19029a8,dima0050,3 weeks ago,stlye)navbar): Fixed navbar's code comments
+fb89667,dima0050,3 weeks ago,fix(navbar): Fixed submit artwork issues for logged out users
+4cd048f,Manzarul Islam,3 weeks ago,Merge pull request #105 from dima0050/bugfix/kara0268/bug-fixes
+ba61888,kara0268,3 weeks ago,fix(collection-items): Prevent duplicate artwork entries in collections
+2f487ea,kara0268,3 weeks ago,fix(rollback): Correct parameter binding for log execution and update directory path
+69f6ac4,kara0268,3 weeks ago,fix(sidebar, version-history): Update relative paths for CSS and JS files
+cdff71f,kara0268,3 weeks ago,Merge branch 'bugfix/kara0268/bug-fixes' of https://github.com/dima0050/COMP9030-Assignment into bugfix/kara0268/bug-fixes
+abc6cd2,kara0268,3 weeks ago,Latest sql data is exported
+a54ef2e,kara0268,3 weeks ago,fix(submit-artwork): Update option values for artwork period selection
+9870587,Ton Thi Thanh Truc,3 weeks ago,Merge pull request #104 from dima0050/fix/dima0050/footer-and-collections
+3ffe4c2,kara0268,3 weeks ago,feat(config): Add BASE_URL definition and improve database connection error handling
+6c51509,dima0050,3 weeks ago,fix(footer-and-collections): Fixed footer, and collections image issues
+b8287fe,kara0268,3 weeks ago,fix(submissions): Add data-id attribute to Edit Artwork button and simplify URL encoding
+0dcf07d,Ton Thi Thanh Truc,3 weeks ago,Merge pull request #103 from dima0050/feat/dima0050/updated-sql-exports
+417c78c,dima0050,3 weeks ago,feat(alerts): Updated sql exports
+0605693,Ton Thi Thanh Truc,3 weeks ago,Merge pull request #102 from dima0050/fix/dima0050/image-issues
+022f987,dima0050,3 weeks ago,fix(image-issues): Fixed image issues of public profile view of artists
+7a804cb,dima0050,3 weeks ago,fix(image-issues): Fixed image issues on submit artwork and manage submissions pages
+179c8f8,dima0050,3 weeks ago,Merge pull request #101 from dima0050/fix-bug
+6b99443,Ton Thi Thanh Truc,3 weeks ago,Update AI Acknowledgement
+42e1d04,Ton Thi Thanh Truc,3 weeks ago,Styling notification section
+619976d,Ton Thi Thanh Truc,3 weeks ago,Update Report artwork page
+44abd1c,Ton Thi Thanh Truc,3 weeks ago,SQL bug fix, syntax error
+42ad664,kara0268,3 weeks ago,Merge pull request #100 from dima0050/fix/dima0050/admin-navbar
+be73f36,dima0050,3 weeks ago,fix(admin-navbar): Fixed avatar issues
+3d64c57,dima0050,3 weeks ago,docs(log)
+31ec2f2,dima0050,3 weeks ago,Merge pull request #99 from dima0050/fix-bug-styling
+af18d7f,Ton Thi Thanh Truc,3 weeks ago,Merge pull request #98 from dima0050/feat/kara0268/admin-edit-artwork-details
+465210b,Ton Thi Thanh Truc,3 weeks ago,Styling
+2f4b264,kara0268,3 weeks ago,Enhance admin functionality and UI: - Update admin redirection logic to exclude submit artwork path. - Refactor navbar actions to simplify user tray display. - Add edit button for submissions in admin review. - Rename period category to art period for clarity in submission handling. - Include admin status in submission response for conditional redirects.
+c7a150a,dima0050,3 weeks ago,Merge pull request #97 from dima0050/style-admin-alert
+2dfbd2f,Ton Thi Thanh Truc,3 weeks ago,Styling
+0e17d25,dima0050,3 weeks ago,Merge pull request #96 from dima0050/alert-noti
+5376234,Ton Thi Thanh Truc,3 weeks ago,Alert and notification and feature
+13cc0cc,kara0268,3 weeks ago,Merge pull request #95 from dima0050/fix/dima0050/nav-and-index-issues
+06d6c15,Ton Thi Thanh Truc,3 weeks ago,Alert and notiffication feature
+3266efe,dima0050,3 weeks ago,fix(version-control): Include navbar and sidebar
+3e7fb05,Ton Thi Thanh Truc,3 weeks ago,Merge pull request #94 from dima0050/fix/dima0050/nav-and-index-issues
+b3fcba4,dima0050,3 weeks ago,fix(index-issues): Fix index issues
+50febb6,dima0050,3 weeks ago,Merge pull request #93 from dima0050/bugfix/public-profile
+20c38ab,Manzarul Islam,3 weeks ago,bugfix/public-profile: fixed public-profile access issue
+2d8717a,dima0050,3 weeks ago,Merge pull request #92 from dima0050/feat/artwork-image-bugfix
+5068b96,Manzarul Islam,3 weeks ago,feat(artwork-image-bugfix): fixed submission image issue
+ac236af,Manzarul Islam,3 weeks ago,Merge pull request #91 from dima0050/bugfix/kara0268/cycle3
+699bc23,kara0268,3 weeks ago,feat(database): Add initial SQL dump for web_dev_db including artists and artworks tables
+9958d0b,kara0268,3 weeks ago,Merge pull request #90 from dima0050/feat/contact-report-bugfix
+d18af2c,Manzarul Islam,3 weeks ago,feat(contact-report-bugfix): fixed cotact-report issue
+e6abc13,kara0268,3 weeks ago,fix(profile-public): Update paths for CSS and JS files to ensure correct loading fix(manage-submissions): Adjust SQL query and image handling for submissions
+849bb0c,Ton Thi Thanh Truc,3 weeks ago,Merge pull request #89 from dima0050/fix/dima0050/nav-and-index-issues
+f07fb05,dima0050,3 weeks ago,Merge branch 'main' into fix/dima0050/nav-and-index-issues
+dd8ac95,dima0050,3 weeks ago,Merge pull request #88 from dima0050/bugfix/kara0268/edit-button
+1d6185e,dima0050,3 weeks ago,fix(index-image-issues): Fix artworks' images issues on index
+c75700e,kara0268,3 weeks ago,fix: update component path for search filter to ensure correct loading
+1d9056d,dima0050,3 weeks ago,fix(nav-and-index-issues): Fixed said issues
+8edd0eb,Ton Thi Thanh Truc,3 weeks ago,Merge pull request #87 from dima0050/feat/admin-audit-trail
+fdd152f,Manzarul Islam,3 weeks ago,feat(admin-audit-trail): ai declaration for audit trail draft
+90f22e7,kara0268,3 weeks ago,fix: update SQL query to correctly join artist information and ensure only approved artworks are fetched
+70b7e29,Manzarul Islam,3 weeks ago,feat(admin-audit-trail): implement audit trail draft
+29d48ee,kara0268,3 weeks ago,feat: add CSRF protection to admin dashboard
+f02991a,kara0268,3 weeks ago,feat: implement CSRF protection in category management API and frontend
+f41ec3d,kara0268,3 weeks ago,fix: update iframe sandbox attribute in reports page for improved security
+d9d3084,kara0268,3 weeks ago,docs: add AI tool usage comments and API endpoint refactoring notes across multiple admin management files
+0c729f1,kara0268,3 weeks ago,feat: edit button modal added. docs: add AI tool usage comments and API endpoint refactoring notes across multiple admin management files
+7576b84,kara0268,3 weeks ago,feat(admin-sensitive-regions): add edit modal for region management with form handling
+d8fc5c5,Manzarul Islam,3 weeks ago,Merge pull request #86 from dima0050/feat/kara0268/admin-sensitive-regions
+ceb287e,kara0268,3 weeks ago,docs(AI-acknowledgement): add links for ChatGPT prompts related to API integration and sensitive regions JSON data
+6aa8b07,kara0268,3 weeks ago,Refactor SensitiveRegionsManager class: Implement API integration for region management, enhance map functionalities, and improve UI interactions in admin-sensitive-regions.js. Add new PHP file for sensitive regions management with session handling and HTML structure in admin-sensitive-regions.php.
+60426ca,Manzarul Islam,3 weeks ago,feat(admin-audit-trail): added a new audit_version inc
+e9e50d2,Manzarul Islam,3 weeks ago,feat(admin-audit-trail): added to table schema to db.sql (artwork_version || admin_audit_log)
+2b35af9,kara0268,3 weeks ago,Merge pull request #85 from dima0050/feat/ai-declarations
+bafb145,Manzarul Islam,3 weeks ago,feat(ai-declarations): declared the use of AI
+30d8f7c,Manzarul Islam,3 weeks ago,Merge pull request #84 from dima0050/feat/kara0268/sensitive-regions-data
+bf48008,kara0268,3 weeks ago,Add SQL scripts for sensitive regions and update database schema
+3fe1f69,Manzarul Islam,3 weeks ago,Merge pull request #83 from dima0050/fix/dima0050/artwork-sensitivity-level
+5e62077,dima0050,3 weeks ago,Merge pull request #82 from dima0050/feat/artist-profile-submission
+3ecc1f9,Manzarul Islam,3 weeks ago,feat(artist-profile-submission): added my submissions to artist-profile
+6d638b6,dima0050,3 weeks ago,docs(ai-acknowledgement): Updated ai acknowledgement
+ded43fd,dima0050,3 weeks ago,Merge branch 'main' into fix/dima0050/artwork-sensitivity-level
+eae98c2,dima0050,3 weeks ago,fix(index-page): Modified sensitivity level on index page's leaflet map.
+6bc2e30,Manzarul Islam,3 weeks ago,Merge pull request #81 from dima0050/report-artwwork-fix
+5ccc010,Ton Thi Thanh Truc,3 weeks ago,Merge branch 'main' into report-artwwork-fix
+c9b49a1,Ton Thi Thanh Truc,3 weeks ago,Add url.inc,php to normalize url path for codespaces and xampp
+89dfc9a,kara0268,3 weeks ago,Merge pull request #80 from dima0050/fix/dima0050/artwork-sensitivity-level
+92f7936,dima0050,3 weeks ago,fix(arwork-sensitivity-level): Added sensitivity level to artworks
+f5663f1,Ton Thi Thanh Truc,3 weeks ago,Update save feature.
+15728b2,Ton Thi Thanh Truc,3 weeks ago,Merge pull request #79 from dima0050/feat/kara0268/admin-moderation-queues-submissions-review
+083f874,kara0268,3 weeks ago,PHP & Database connection with CRUD functions and code refactor
+49f027a,Ton Thi Thanh Truc,3 weeks ago,Modify report artwork feature.
+2e83a5b,Manzarul Islam,3 weeks ago,Merge pull request #78 from dima0050/feat/dima0050/index-php
+e9e403a,dima0050,3 weeks ago,Merge branch 'main' into feat/dima0050/index-php
+ac5b917,dima0050,3 weeks ago,feat(index-php): Dynamically fetches artworks on index for leaflet and featured arts/
+af9d252,kara0268,3 weeks ago,Merge pull request #77 from dima0050/feat/contact-report-improvement
+3599745,Manzarul Islam,3 weeks ago,feat(contact-us-improvement): added link to sidebar
+b75010a,kara0268,3 weeks ago,Merge pull request #76 from dima0050/docs/dima0050/ai-acknowledgement
+201419e,Ton Thi Thanh Truc,3 weeks ago,Update browse art list
+c7dcadf,dima0050,3 weeks ago,Merge branch 'main' into docs/dima0050/ai-acknowledgement
+e92f9e8,kara0268,3 weeks ago,Merge pull request #75 from dima0050/feat/contact-us-report
+000606d,dima0050,3 weeks ago,Merge pull request #74 from dima0050/bugfix/kara0268/login-and-database-fixes
+483070c,dima0050,3 weeks ago,docs(ai-acknowledgemet): Added ai-acknowledgement file. Also added ai acknowledgement statements on some pages.
+7e98fff,Manzarul Islam,3 weeks ago,feat(contact-us-report): added contact report for admin panel
+3547077,kara0268,3 weeks ago,Add new artist and artwork data; update SQL scripts
+2ac56ce,kara0268,3 weeks ago,Merge pull request #73 from dima0050/feat/artist-collections-improvement
+b859b09,Manzarul Islam,3 weeks ago,feat(artist-profile-improvement): fixed navbar and sidebar view collections page
+9798829,Manzarul Islam,3 weeks ago,feat(artist-profile-improvement): implement CRUD operation for artist-collections
+d2039b9,Manzarul Islam,3 weeks ago,Merge pull request #72 from dima0050/feat/dima0050/sidebar-for-general-public
+91b0ab9,dima0050,3 weeks ago,Merge branch 'main' into feat/dima0050/sidebar-for-general-public
+3757567,dima0050,3 weeks ago,docs(cleaned-comments): Cleaned code comments for the involved files in this commit
+a983354,dima0050,3 weeks ago,fix(navigation): Fixed navbar and sidebar issues for artist, general user, and admin
+b33c6b3,dima0050,3 weeks ago,Merge pull request #71 from dima0050/report-artwork
+99d1496,Ton Thi Thanh Truc,3 weeks ago,Resolve bug when footer logo not loaded.
+5a67aef,Ton Thi Thanh Truc,3 weeks ago,Update Report Art Work feature
+6dad85c,dima0050,3 weeks ago,fix(navbar-and-sidebar-for-general-public): Modified navbar and sidebar display for general public user
+8ac4fe7,Ton Thi Thanh Truc,3 weeks ago,Update database schema for report artwork.
+c5860bc,dima0050,3 weeks ago,feat(sidebar-for-general-public): Modified sidebar for general public user
+24107e1,kara0268,3 weeks ago,Merge pull request #70 from dima0050/feat/dima0050/request-artist-verification-php
+f3066b3,dima0050,3 weeks ago,Merge branch 'main' into feat/dima0050/request-artist-verification-php
+c8bfcdf,dima0050,3 weeks ago,fix(manage-submissions): Fixed managed submissions list for general users
+f73d50c,Manzarul Islam,3 weeks ago,Merge pull request #69 from dima0050/feat/kara0268/admin-user-management
+ef84acb,kara0268,3 weeks ago,Refactor Admin User Management: Replace HTML with PHP, implement API for user management, and enhance UI with modals for adding, editing, and deleting users. Remove dummy data and integrate dynamic user fetching. Update styles for modals and user table.
+51e0241,dima0050,3 weeks ago,feat(request-artist-verification-php): Modified submit-artwork to handle artist-verification
+6451e66,dima0050,3 weeks ago,feat(request-artist-verification-php): Updated users and artists tables to handle the verification
+c92dd4e,dima0050,3 weeks ago,feat(request-artist-verification-php): Creates request-artist-verification-php file
+6b53413,Ton Thi Thanh Truc,3 weeks ago,Merge pull request #68 from dima0050/feat/artist-profile-improvement
+9b06490,Manzarul Islam,3 weeks ago,feat(artist-profile-improvement): fixed mobile & address fields issue
+2971f85,Manzarul Islam,3 weeks ago,Merge pull request #67 from dima0050/feat/kara0268/users-data
+b9c143a,kara0268,3 weeks ago,feat(submissions): add new submission entry for artwork with status 'Rejected'
+f08e155,kara0268,3 weeks ago,feat(users): add mobile and address fields to users table and update seed data
+6d1b93e,Ton Thi Thanh Truc,3 weeks ago,Merge pull request #66 from dima0050/feat/kara0268/admin-category-pages
+57e5aea,kara0268,3 weeks ago,Merge pull request #65 from dima0050/update-browse-art-list
+c584efc,kara0268,3 weeks ago,feat(category-management): implement CRUD operations for categories in admin panel
+c3c3197,Ton Thi Thanh Truc,3 weeks ago,Update seed data
+2cea7c0,Ton Thi Thanh Truc,3 weeks ago,Update browse-art-list page
+7a03aaf,Ton Thi Thanh Truc,3 weeks ago,Update art-detail-page.php
+5aa5afc,Ton Thi Thanh Truc,3 weeks ago,Update art-detail-page
+42046fe,Ton Thi Thanh Truc,3 weeks ago,Update art-detail-page
+a4b039d,kara0268,3 weeks ago,Merge pull request #64 from dima0050/feat/artist-profile-improvement
+308bedc,Manzarul Islam,3 weeks ago,feat(artist-profile-improvement): improved pubic arist profile.
+7d83e34,Manzarul Islam,3 weeks ago,feat(artist-profile-improvement): fixed edit form POST issue.
+7dfeac9,Manzarul Islam,3 weeks ago,feat(artist-profile-improvement): fixed profile-edit UI issue.
+e77fa87,dima0050,3 weeks ago,Merge pull request #63 from dima0050/bugfix/kara0268/path-issue
+8401c40,kara0268,3 weeks ago,fix(navbar): update logout paths and fix hardcoded links
+41da499,kara0268,3 weeks ago,Merge pull request #61 from dima0050/bugfix/artist-collections
+d30c68e,kara0268,3 weeks ago,Merge branch 'main' into bugfix/artist-collections
+9f8b625,Manzarul Islam,3 weeks ago,Merge pull request #62 from dima0050/feat/dima0050/register-user-php
+2ff3e56,dima0050,3 weeks ago,Merge branch 'main' into feat/dima0050/register-user-php
+ac91ac8,dima0050,3 weeks ago,fix(register-user-php): Improved user registration
+8056a89,Manzarul Islam,3 weeks ago,bugfix(artist-collections): resolved -an error occurred while submitting a new collection
+a2ce06e,dima0050,3 weeks ago,feat(register-php): Completed user registration
+28afbc0,dima0050,3 weeks ago,Merge pull request #60 from dima0050/feat/kara0268/artist-collection
+2be7323,kara0268,3 weeks ago,feat(profile-view): enhance layout with sidebar and additional styles
+1ebf17d,kara0268,3 weeks ago,fix(artist-collections): update require_once paths for CODESPACE and LOCALHOST environments
+001a159,Manzarul Islam,3 weeks ago,Merge pull request #59 from dima0050/bugfix/kara0268/paths-for-codespace
+1ef6888,kara0268,3 weeks ago,feat(artist-collections): add utilities stylesheet and update body class for collections page
+f0ab0d1,kara0268,3 weeks ago,feat(navbar): update navigation paths to use dynamic base path
+07f3637,dima0050,3 weeks ago,Merge pull request #58 from dima0050/feat/artist-profile
+84a3313,dima0050,3 weeks ago,feat(register-php): Updates register logic
+08aad42,Manzarul Islam,3 weeks ago,feat(artist-profile): updated arist profiles
+8431284,Manzarul Islam,3 weeks ago,feat(artist-profile): converted profile-view and profile-public to php
+77aa8d1,dima0050,3 weeks ago,feat(register-php): Creates register-php
+70d5984,dima0050,3 weeks ago,Merge pull request #57 from dima0050/feat/kara0268/admin-category-management
+cddee95,kara0268,3 weeks ago,Merge branch 'main' into feat/kara0268/admin-category-management
+c5d16ff,kara0268,3 weeks ago,fix(navbar, sidebar): update navigation paths to use relative URLs
+bc6265e,Manzarul Islam,3 weeks ago,feat(artist-profile): converted profile-edit to php
+aa6605f,Manzarul Islam,3 weeks ago,Merge pull request #56 from dima0050/fix/dima0050/navigation-and-artist-pages
+fdbe120,dima0050,3 weeks ago,Merge branch 'main' into fix/dima0050/navigation-and-artist-pages
+b01cdf7,dima0050,3 weeks ago,Merge pull request #55 from dima0050/feat/bug-fixing
+f252406,dima0050,3 weeks ago,fix(navigation-and-artist-pages): Fixed navigation to use absolute paths and improved submit-artwork and manage-submissions pages
+9b0e3b5,Manzarul Islam,3 weeks ago,feat(bug-fixing): resolved contact-us issue
+dcf1693,kara0268,3 weeks ago,feat(admin-category-management): implement category management with search functionality and modal dialogs
+843c3ac,Ton Thi Thanh Truc,3 weeks ago,Merge pull request #54 from dima0050/feat/kara0268/session-persist-codespace
+db04485,kara0268,3 weeks ago,feat(session): centralize session handling by creating session.inc.php and updating references
+1cd10f1,kara0268,3 weeks ago,Merge pull request #53 from dima0050/fix/dima0050/upload-image-for-manage-submission-and-submit-artwork
+89e6342,dima0050,3 weeks ago,style(manage-submission-and-submit-artwork): Organize code
+683864e,dima0050,3 weeks ago,fix(artwork-images-data): Updates artwork-image-data-sql seed for the images to have the correct url path
+c86a309,dima0050,3 weeks ago,docs(updated-pr-roster): Updated pr roster
+eba1af4,dima0050,3 weeks ago,fix(upload-image): Fixed upload-image for submit artwork and manage-submissions
+882ce1e,dima0050,3 weeks ago,fix(upload-img-directory): Fixed upload image directory to be stored in browse-art-list folder
+b7c62dc,dima0050,3 weeks ago,Merge branch 'main' into feat/dima0050/submit-artwork-php
+f07b29f,Ton Thi Thanh Truc,3 weeks ago,Merge pull request #52 from dima0050/feat/about-us
+974faa0,Manzarul Islam,3 weeks ago,feat(about-us): updated about-us page
+0e8069f,dima0050,3 weeks ago,Merge branch 'main' into feat/dima0050/submit-artwork-php
+82116bb,dima0050,3 weeks ago,Merge pull request #50 from dima0050/feat/contact-us
+e1ba226,dima0050,3 weeks ago,feat(submit-artwork-php): Modified submit-artwork-php to be dynamically connected with manage-submissions-php
+5e0396e,Manzarul Islam,3 weeks ago,feat(contact-us): save submissions to contact_message
+6c314fb,Manzarul Islam,3 weeks ago,feat(contact-us): converted contact-us to php
+b22e43a,Manzarul Islam,3 weeks ago,feat(contact-us): added sql for creating contact_messages in create-table.sql
+d57490a,kara0268,3 weeks ago,Merge pull request #49 from dima0050/feat/artist-collections
+8944429,Manzarul Islam,3 weeks ago,feat(about-us): converted about-us page to PHP
+c33e242,Manzarul Islam,3 weeks ago,feat(artist-collections): added artist-collections.php and collections_process.inc.php
+e59ce7a,kara0268,3 weeks ago,Merge branch feat/dima0050/manage-submissions-php into main with resolved conflicts
+ebf8d9e,dima0050,3 weeks ago,feat(manage-submissions-php): Modified manage-submissions-php to suit the schema
+98f1923,Ton Thi Thanh Truc,3 weeks ago,Merge pull request #47 from dima0050/bugfix/kara0268/visibility-issue-and-code-refactor
+b185c5f,kara0268,3 weeks ago,refactor(dbconn): streamline database connection handling for CODESPACE and LOCALHOST delete(index.html): remove unused index.html file fix(loadComponents): clean up redundant code in getBasePath function
+0f90e71,dima0050,3 weeks ago,Merge branch 'main' into feat/dima0050/manage-submissions-php
+09452a1,Manzarul Islam,3 weeks ago,feat(about-us): conver page to PHP
+52819ef,kara0268,3 weeks ago,Merge pull request #46 from dima0050/cycle3-ton0005
+b71ade5,dima0050,3 weeks ago,Merge pull request #45 from dima0050/feat/kara0268/auth
+59a6715,Ton Thi Thanh Truc,3 weeks ago,Update csrf.inc.php (security), flash.inc.php (message handling)
+aee60a7,dima0050,3 weeks ago,feat(sql-data): Updated sql for artworks, artwork-images, and submision-data
+9dbe3a7,kara0268,3 weeks ago,feat(auth): update login and registration to use email instead of username; refactor database connection handling
+44946c0,Ton Thi Thanh Truc,3 weeks ago,Update browse-art-list, art-detail-page
+9075884,dima0050,3 weeks ago,Merge branch 'main' into feat/dima0050/manage-submissions-php
+166b030,dima0050,3 weeks ago,fix(session): Fixing the nvabar issues
+43fb8f1,dima0050,3 weeks ago,feat(login): Modified login's dbconn path
+2479ee7,dima0050,3 weeks ago,Merge pull request #44 from dima0050/feat/kara0268/sql-sample-data
+85d470d,kara0268,3 weeks ago,feat(database): update database connection to use environment variables and improve error handling feat(sql): add initial data for artists and users
+3a4f20b,dima0050,3 weeks ago,Merge branch 'main' into feat/dima0050/manage-submissions-php
+d1d5336,dima0050,3 weeks ago,feat(submit-artworks-php): Updates submit artwork .inc.php and .js files based on the schema.
+4f22075,Manzarul Islam,3 weeks ago,Merge pull request #43 from dima0050/feat/kara0268/cycle-3-improvements
+1f20728,kara0268,3 weeks ago,Refactor codebase to transition from cycle2 to cycle3
+e9cee8c,dima0050,3 weeks ago,Merge branch 'main' into feat/dima0050/manage-submissions-php
+9841b2b,dima0050,3 weeks ago,Merge pull request #42 from dima0050/feat/kara0268/database-schema
+6425f07,kara0268,3 weeks ago,feat(database): create initial SQL schema for users, artists, artworks, and related entities
+1b18a1c,kara0268,3 weeks ago,feat(database-dump): add initial MariaDB dump for web_dev_db
+00fccc2,dima0050,4 weeks ago,feat(artworks-and-submissions-sql): Created a sample artworks and submissions tables.
+f1ad74f,dima0050,4 weeks ago,feat(submit-artwork): Dynamically fetches details from manage submissions list.
+f09dd22,dima0050,4 weeks ago,feat(manage-submissions): Dynamic manage submissions list.
+bb4e5c7,dima0050,4 weeks ago,feat(manage-submissions-php): Modified manage-submissions page to utilise data from backend (sql & php).
+3e049ed,Ton Thi Thanh Truc,4 weeks ago,Merge pull request #41 from dima0050/feat/dima0050/cycle-3-setup
+d55ff05,dima0050,4 weeks ago,feat(cycle-3-setup): Duplicated cycle 2 folders in cycle3.
+7a872ba,Manzarul Islam,4 weeks ago,Merge pull request #40 from dima0050/feat/kara0268/improvements-for-cycle-2
+afc94e9,Manzarul Islam,4 weeks ago,Merge branch 'main' into feat/kara0268/improvements-for-cycle-2
+addaeb4,Esra,4 weeks ago,feat(admin-sensitive-regions): add AI tool usage acknowledgment in comment block
+233b98b,Esra,4 weeks ago,feat(AI-acknowledgement): enhance acknowledgment section with additional details on AI tool usage
+f060e32,kara0268,4 weeks ago,Merge pull request #39 from dima0050/feat/dima0050/db-connection
+9d5b9c8,dima0050,4 weeks ago,docs(meeting-notes): Include a meeting notes in the meeting-notes folder.
+fce6a15,dima0050,4 weeks ago,feat(db-connection): Replaced line 2 of Dockerfile to "FROM mcr.microsoft.com/devcontainers/php:0-8.2"
+dd71836,Ton Thi Thanh Truc,4 weeks ago,Merge pull request #38 from dima0050/feat/dima0050/user-registration
+99c7485,dima0050,4 weeks ago,feat(reset-password): Updated reset-password.js
+4ae73b5,dima0050,4 weeks ago,feat(user-registration): Updated register js to include the AI-acknowledgement comment.
+eb6e28c,dima0050,4 weeks ago,feat(user-registration): Updated AI-acknowledgement.md for the register screen.
+4c1cb43,dima0050,4 weeks ago,Merge branch 'main' into feat/dima0050/user-registration
+d1141a2,Manzarul Islam,4 weeks ago,Merge pull request #37 from dima0050/feat/kara0268/improvements-for-cycle-2
+819c2bc,dima0050,4 weeks ago,feat(artist-verification): Improved user registration with artist verificataion section.
+daf1800,dima0050,5 weeks ago,feat(user-registration): Created user registration page and improved login page with forgot password.
+8584309,Esra,5 weeks ago,feat(AI-acknowledgement): update AI links section with additional references and acknowledgements.
+f684049,Esra,5 weeks ago,feat(sensitive-regions): add management page for sensitive regions with map and table views
+37cb46e,Esra,5 weeks ago,feat(sensitive-regions): add management page for sensitive regions with map and table views
+13eabe2,Esra,5 weeks ago,feat(navbar): update avatar image to user profile picture
+8f71841,dima0050,5 weeks ago,feat(user-registration): Createed user registration page and improved login page.
+909478c,dima0050,5 weeks ago,Merge pull request #36 from dima0050/feat/audit-trail
+a94c25e,Manzarul Islam,5 weeks ago,feat(audit-trail): added version history and audir trail page.
+82ec91f,Manzarul Islam,5 weeks ago,feat(audit-trail): added version history and audir trail page.
+3e8f90b,dima0050,7 weeks ago,docs(c2-log): Created the log file for cycle 2.
+f687b08,dima0050,7 weeks ago,Merge pull request #35 from dima0050/feat/kara0268/revision-admin-screens
+4df0a82,Esra,7 weeks ago,reviseion for admin submissions review screen, added authorisation to admin dashboard screen, code refactor
+8b91143,dima0050,7 weeks ago,Merge pull request #34 from dima0050/feat/ai-declaration
+1d1d06c,Manzarul Islam,7 weeks ago,feat(ai-declaration): added ai declaration statement
+9f841ea,kara0268,7 weeks ago,Merge pull request #33 from dima0050/cycle2/update-doc
+d4a8ca0,Ton Thi Thanh Truc,7 weeks ago,Merge pull request #32 from dima0050/docs/kara0268/docs-update
+2743894,Ton Thi Thanh Truc,7 weeks ago,Update AI Acknowledgement document.
+0684cdc,Esra,7 weeks ago,Docs update
+441a4b8,kara0268,7 weeks ago,Merge pull request #31 from dima0050/feat/dima0050/homepage-and-browse-art-list
+4bbb53b,dima0050,7 weeks ago,style(usage-guidelines): Fixed minor style issues.
+7dbc2f3,dima0050,7 weeks ago,feat(homepage-and-browse-art-list): Established smooth navigation across pages.
+9611f29,dima0050,7 weeks ago,Merge branch 'main' into feat/dima0050/homepage-and-browse-art-list
+f9c81e8,dima0050,7 weeks ago,feat(homepage-and-browse-art-list): Improve connection between pages.
+03091e0,dima0050,7 weeks ago,Merge pull request #30 from dima0050/feat/artist-public-profile
+70a7a8a,Manzarul Islam,7 weeks ago,feat(artist-public-profile): added artist public profile pages and linked with art detais page
+b13e498,Manzarul Islam,7 weeks ago,Merge pull request #29 from dima0050/style/dima0050/homepage-and-informational-pages
+93277ed,Manzarul Islam,7 weeks ago,Merge branch 'main' into style/dima0050/homepage-and-informational-pages
+ee3f889,kara0268,7 weeks ago,Merge pull request #28 from dima0050/cycle2/ton0005
+a939c4d,dima0050,7 weeks ago,style(homepage-and-login): Improved styling of said pages.
+acfef3d,dima0050,7 weeks ago,style(homepage-and-informational-pages): Improved styling to be more consistent.
+2e974a4,Ton Thi Thanh Truc,7 weeks ago,Update link to artist profile, edit minor bugs
+2fdb651,Ton Thi Thanh Truc,7 weeks ago,Merge pull request #27 from dima0050/feat/dima0050/homepage
+a3f754c,dima0050,7 weeks ago,feat(homepage-links): Added some links to the navbar and footer based on the new pages merged to main.
+02c4e66,dima0050,7 weeks ago,Merge branch 'main' of https://github.com/dima0050/COMP9030-Assignment into feat/dima0050/homepage
+4d6ee7c,dima0050,7 weeks ago,feat(homepage): Created homepage and improved links among pages.
+ac7f7c0,dima0050,7 weeks ago,Merge pull request #26 from dima0050/cycle2/ton0005
+f69d577,Ton Thi Thanh Truc,7 weeks ago,fix small bugs
+9db934f,Ton Thi Thanh Truc,7 weeks ago,Add comment for easy understanding.
+4570a0a,Ton Thi Thanh Truc,7 weeks ago,Update pages for Cycle 2
+da939bc,Ton Thi Thanh Truc,8 weeks ago,Merge pull request #22 from dima0050/feat/about-us-and-contact-us-pages
+14ca966,Manzarul Islam,8 weeks ago,Merge pull request #24 from dima0050/feat/kara0268/guidelines-screen
+2af4871,Esra,8 weeks ago,Added guidelines screen
+e4f899c,kara0268,8 weeks ago,Merge pull request #23 from dima0050/feat/artist-collections
+c251d06,Manzarul Islam,8 weeks ago,feat(artist-collections): added  My Collections pages
+012a0c8,dima0050,8 weeks ago,Merge pull request #21 from dima0050/feat/artist-profile-screens
+886fe20,Manzarul Islam,8 weeks ago,feat(about-us-and-contact-us): added About Us and Contact Us pages.
+2610fda,Manzarul Islam,8 weeks ago,feat(artist-profile): added artist profile view & edit screens
+9934737,dima0050,8 weeks ago,Merge pull request #20 from dima0050/feat/kara0268/admin-screens
+5e86294,Esra,8 weeks ago,improvements on admin screens - admin category tag management and admin dashboard
+637ebe2,Esra,8 weeks ago,improvements on admin screens - admin submissions review
+9e14ef9,Esra,8 weeks ago,improvements on admin screens - admin dashboard, admin submissions review, and admin user management
+6766286,Esra,8 weeks ago,improvements on admin screens - admin dashboard and admin submissions review
+bc0a87e,Ton Thi Thanh Truc,8 weeks ago,Merge branch 'main' of https://github.com/dima0050/COMP9030-Assignment
+ae338ac,Manzarul Islam,8 weeks ago,Merge pull request #19 from dima0050/feat/dima0050/login-navigation-and-artist-menu
+49c3c19,dima0050,8 weeks ago,Merge pull request #17 from dima0050/feat/kara0268/admin-dashboard
+b907acc,dima0050,8 weeks ago,feat(login-navigation-and-artist-menu): Cleaned the code structure by removing commented drafts.
+32260a0,dima0050,8 weeks ago,feat(login-navigation-and-artist-menu): Completed basic login navigation and two artist menu featuring submitting an artwork and managin submission.
+fe44c90,Ton Thi Thanh Truc,8 weeks ago,Merge pull request #18 from dima0050/feat/dima0050/added-cycle2-structure-and-reusable-components
+dd591d4,dima0050,8 weeks ago,feat(cycle2-structure-and-components): Created cycle2 folder structure and provided reusable components for building the pages.
+56acaf3,Esra,9 weeks ago,Improvements on admin dashboard page
+e58b47e,dima0050,9 weeks ago,Merge pull request #16 from dima0050/docs/kara0268/site-map
+ec30dd6,kara0268,9 weeks ago,Added arts page
+b09a657,kara0268,9 weeks ago,Added admin user page
+8ffb0e9,kara0268,9 weeks ago,Added site map
+9c36a7d,kara0268,9 weeks ago,Added site map
+af94994,kara0268,9 weeks ago,Added site map
+63c4264,kara0268,9 weeks ago,Added admin dashboard UI
+bde1053,Ton Thi Thanh Truc,10 weeks ago,rename imgs
+1bad136,dima0050,2 months ago,docs(c1-log): Updated c1-log.csv file.
+f372d40,dima0050,2 months ago,Merge pull request #15 from dima0050/docs/isla0107/update-design-rationale-documentv2
+8e4e3e0,dima0050,2 months ago,Merge branch 'main' into docs/isla0107/update-design-rationale-documentv2
+5304279,Manzarul Islam,2 months ago,docs: updated design principles & justification.
+9e81ba3,dima0050,2 months ago,docs(c1-log): Created log for cycle 1.
+f0267ec,Ton Thi Thanh Truc,2 months ago,Merge pull request #14 from dima0050/docs/isla0107/updated-design-rationale-document
+49b4970,Manzarul Islam,2 months ago,docs: updated design principles & justification.
+55196ae,Manzarul Islam,2 months ago,docs: updated design principles & justification.
+2b2e6b4,Manzarul Islam,2 months ago,docs: updated design principles & justification.
+2702083,Manzarul Islam,2 months ago,Merge pull request #13 from dima0050/cycle1/ton0005/update-design-rationale-document
+a4e44a4,Ton Thi Thanh Truc,2 months ago,Update design rationale document
+b3dd803,dima0050,2 months ago,Merge pull request #12 from dima0050/docs/kara0268/update-design-rationale-document-missing-parts
+16cfcdc,kara0268,2 months ago,docs: update design rationale document (fixed and added missing parts)
+25b2e5c,kara0268,2 months ago,Merge pull request #11 from dima0050/docs/isla0107/update-design-rationale-document
+0ebbeb5,Manzarul Islam,2 months ago,Merge pull request #10 from dima0050/docs/kara0268/update-design-rationale-document
+5bcb068,kara0268,2 months ago,docs(design-rationale-document): Updated design-rationale-document.md
+586516a,Manzarul Islam,2 months ago,docs: update design rationale document (landing + user profile settings)
+c141def,Ton Thi Thanh Truc,2 months ago,Merge pull request #9 from dima0050/docs/dima0050/update-design-rationale-document
+09be3c3,Ton Thi Thanh Truc,2 months ago,Merge branch 'main' into docs/dima0050/update-design-rationale-document
+b59c7cd,dima0050,2 months ago,docs(design-rationale-document): Updated the design-rationale-document.md.
+f90a1df,dima0050,2 months ago,Merge pull request #7 from dima0050/cycle1/ton0005/update
+1049672,Ton Thi Thanh Truc,2 months ago,update img src
+842ec24,Ton Thi Thanh Truc,2 months ago,Update imgs for personas, user flows, wireframes,, rationale document
+95d6a16,Ton Thi Thanh Truc,2 months ago,update
+452e434,Manzarul Islam,2 months ago,Merge pull request #6 from dima0050/docs/dima0050/design-rationale-document-markdown-file-setup
+51591b5,dima0050,2 months ago,docs(design-rationale-document): Created a design-rationale-document.md file with structure, and created directories for other deliverables.
+24d7e50,Ton Thi Thanh Truc,2 months ago,Update persona-drafts.md
+d169684,kara0268,3 months ago,Merge pull request #5 from dima0050/docs/dima0050/update-persona-draft
+ad26ecc,dima0050,3 months ago,docs(persona-drafts): Added persona drafts for registered users and updates document format
+70c65a8,Manzarul Islam,3 months ago,Merge pull request #4 from dima0050/docs/ton0005/update-persona-draft
+45bbca5,Manzarul Islam,3 months ago,Merge branch 'main' into docs/ton0005/update-persona-draft
+0105d85,dima0050,3 months ago,Merge pull request #3 from dima0050/docs/kara0268/persona-drafts
+4c2e1fa,Ton Thi Thanh Truc,3 months ago,Merge pull request #2 from dima0050/docs/isla0107/update_my_persona
+91c459d,Manzarul Islam,3 months ago,docs(persona): updated persona details for admin
+a4fcc46,Manzarul Islam,3 months ago,docs(persona): expanded admin persona with device info, behavoiur and quote.
+6a578f4,Ton Thi Thanh Truc,3 months ago,docs: Added persona descriptions for casual visitors
+74d542a,Manzarul Islam,3 months ago,docs(persona): updated persona details for admin
+d5c71ab,kara0268,3 months ago,added persona details
+0cdce00,Manzarul Islam,3 months ago,docs(persona): added persona details for admin
+dbf6bfb,kara0268,3 months ago,Merge pull request #1 from dima0050/docs/dima0050/persona-drafts-markdown-file-setup
+f182a42,dima0050,3 months ago,docs(persona-drafts): Created the persona-drafts.md and provided simple document structure
+67dab60,dima0050,3 months ago,Initial Project Setup for Team Repo
+48be20e,dima0050,3 months ago,Initial commit

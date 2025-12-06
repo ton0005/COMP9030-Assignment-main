@@ -1,0 +1,85 @@
+:root { --nav-height: 72px; }
+@media (max-width: 768px){ :root { --nav-height: 56px; } }
+
+.main.page-guidelines {
+  /* margin-top: var(--nav-height); */
+  /* padding: 0 16px 48px; */
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 24px;
+}
+
+.guidelines-wrap {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.lead {
+  color: #555;
+  margin: 8px 0 16px;
+  max-width: 720px;
+}
+
+.guidelines-wrap h2 {
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+
+#page-title { text-align: center; }
+
+.guidelines-wrap p,
+.guidelines-wrap ul {
+  color: #444;
+  line-height: 1.6;
+  margin: 0 0 12px 0;
+}
+
+.guidelines-wrap ul {
+  padding-left: 20px;
+  list-style: disc;
+}
+
+.ethical-considerations-btns{
+  gap: 10px;
+  max-width: fit-content;
+  display: flex;
+  flex-direction: column;
+}
+
+.guidelines-aside {
+  margin-top: var(--nav-height);
+}
+
+
+
+.contact-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 0 0 1px rgba(0,0,0,.06);
+  position: sticky;
+  top: calc(var(--nav-height) + 16px);
+  text-align: center;
+}
+
+/* Two-column layout */
+.main.main.page-guidelines{
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 24px;
+}
+
+@media (max-width: 720px){
+  .guidelines-wrap { margin: 1.5rem; }
+  .guidelines-aside { transform: translateX(-48px); }
+  .main.main.page-guidelines {
+    display: block !important;
+  }
+}
+
+/* #-# START COMMENT BLOCK #-#
+AI Tool used
+dima0050's Link 2
+kara0268's Link 1 and Link 2
+Provided efficiency in repetitive tasks
+#-# END COMMENT BLOCK #-# */

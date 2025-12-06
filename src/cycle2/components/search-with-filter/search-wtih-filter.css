@@ -1,0 +1,324 @@
+/* 
+.search-bar-container {
+  display: grid;
+  grid-template-columns: var(--filter-width) 1fr 44px;
+  align-items: center;
+  overflow: hidden;
+  width: var(--control-width);
+}
+
+.filter-dropdown {
+  position: relative;
+  width: 150px;
+  background: #fff;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  cursor: pointer;
+  height: var(--input-height);
+}
+
+.filter-selected {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  height: 100%;
+}
+
+.filter-selected span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-right: 8px;
+}
+
+.filter-selected .icon-dropdown {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.filter-options {
+  display: none;
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+.filter-options li {
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.filter-options li:hover {
+  background: var(--bg-light);
+}
+
+.search-input-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  height: var(--input-height);
+  background: #fff;
+}
+
+.search-input-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0 12px;
+  font-size: 16px;
+}
+
+.icon-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  stroke: var(--primary);
+} */
+
+/* ---------- CONTROLS: Search with filter / dropdown / search ---------- */
+[data-control] {
+  width: var(--control-width);
+  height: var(--input-height);
+  /* border: 1px solid var(--primary); */
+  border-radius: var(--radius);
+  background: #fff;
+}
+
+/* Search with filter */
+.search-bar-container {
+  display: grid;
+  grid-template-columns: var(--filter-width) 1fr 44px;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* SEARCH BAR WRAPPER */
+.search-bar-wrapper {
+  display: flex;
+  gap: 8px; /* Closer gap */
+  width: 724px;
+  align-items: center;
+}
+
+/* DROPDOWN */
+.filter-dropdown {
+  position: relative;
+  width: 150px;
+  background: #fff;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  cursor: pointer;
+  height: var(--input-height);
+}
+
+.filter-selected {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 12px;
+  justify-content: space-between; /* ensures icon is pushed to the far right */
+}
+
+.filter-selected span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-right: 8px; /* optional small spacing from the icon */
+}
+
+.filter-selected .icon-dropdown {
+  flex-shrink: 0; /* keeps the icon from shrinking */
+  width: 20px;
+  height: 20px;
+}
+
+
+/* DROPDOWN OPTIONS */
+.filter-options {
+  display: none;
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  width: 100%;
+  background: #fff;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+.filter-options li {
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.filter-options li:hover {
+  background: var(--bg-light);
+}
+
+/* SEARCH INPUT BOX */
+.search-input-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  height: var(--input-height);
+  background: #fff;
+  /* padding-right: 12px; */
+}
+
+.search-input-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0 12px;
+  font-size: 16px;
+}
+
+.icon-button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  stroke: var(--primary);
+}
+
+.filter-dropdown__label { white-space: nowrap; }
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: calc(100% + 1px);
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 0 8px 16px rgba(17, 24, 40, 0.08);
+  z-index: 10;
+  overflow: hidden;
+}
+.dropdown-menu li {
+  list-style: none;
+  padding: 10px 12px;
+  color: var(--text);
+  cursor: pointer;
+}
+.dropdown-menu li:hover { background: var(--bg-light); }
+
+.search-input__field {
+  border: 0;
+  outline: 0;
+  font-size: 16px;
+  height: 100%;
+  padding: 0 12px;
+  color: var(--text);
+}
+.icon-button {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  background: #fff;
+  border: 0;
+  border-left: 1px solid var(--primary);
+  cursor: pointer;
+}
+
+/* SEARCH, DROPDOWN, FILTER */
+.search-bar-container {
+  display: flex;
+  align-items: center;
+  width: 724px;
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  height: var(--input-height);
+  background: #fff;
+  overflow: hidden;
+}
+
+.filter-dropdown {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 192px;
+  padding: 0 12px;
+  border-right: 1px solid var(--primary);
+}
+
+.search-bar-container input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0 12px;
+  font-size: 16px;
+}
+
+.icon-button {
+  background: none;
+  border: none;
+  padding: 0 12px;
+  cursor: pointer;
+}
+
+.dropdown,
+
+.search-input {
+  width: 724px;
+  height: var(--input-height);
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+  background: #fff;
+}
+
+.search-input input {
+  border: none;
+  outline: none;
+  flex: 1;
+  padding: 0 12px;
+  font-size: 16px;
+}
+
+/* ICONS */
+.icon {
+  width: 20px;
+  height: 20px;
+  stroke: currentColor;
+}

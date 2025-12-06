@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arist Edit Profile</title>
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="../../shared/css/variables.css" />
+  <link rel="stylesheet" href="../../shared/css/reset.css" />
+  <link rel="stylesheet" href="../../shared/css/typography.css" />
+  <link rel="stylesheet" href="../../shared/css/utilities.css" />
+
+  <!-- Components -->
+  <link rel="stylesheet" href="../../components/navbar/navbar.css" />
+  <link rel="stylesheet" href="../../components/sidebar/sidebar.css" />
+  <link rel="stylesheet" href="../../components/card/card.css" />
+  <link rel="stylesheet" href="../../components/pagination/pagination.css" />
+  <link rel="stylesheet" href="../../components/footer/footer.css" />
+
+  <!-- Page CSS -->
+  <link rel="stylesheet" href="./profile-edit.css" />
+</head>
+<body class="dashboard-page">
+  <div id="navbar-placeholder"></div>
+  <div id="sidebar-placeholder"></div>
+
+  <main class="main profile-edit" aria-labelledby="page-title">
+    <h1 id="page-title" class="sr-only">Edit Profile</h1>
+
+    <form id="profileForm" novalidate>
+      <div class="form-grid">
+        <!-- Avatar uploader -->
+        <section class="avatar-section">
+          <label class="label">Profile Picture</label>
+          <div class="uploader" aria-label="Profile picture uploader">
+            <div class="dropzone" id="dropzone" tabindex="0">
+              <input id="avatarInput" type="file" accept="image/*" hidden>
+              <img id="avatarPreview" alt="Profile picture preview" hidden>
+              <div class="placeholder" id="avatarPlaceholder">
+                <p>Drag & drop</p>
+                <button type="button" class="btn" id="btnBrowse">Browse</button>
+              </div>
+            </div>
+            <button type="button" class="btn" id="btnRemove">Remove</button>
+          </div>
+        </section>
+
+        <!-- Fields -->
+        <section class="fields">
+          <label class="label" for="name">Full Name</label>
+          <input id="name" name="name" autocomplete="name" required>
+          <small class="error" id="errName"></small>
+
+          <label class="label" for="bio">Bio</label>
+          <textarea id="bio" name="bio" rows="4" maxlength="240" placeholder="Provide a bio"></textarea>
+          <small class="muted" id="bioCount">0 / 240</small>
+
+          <label class="label" for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <small class="error" id="errEmail"></small>
+
+          <label class="label" for="address">Address</label>
+          <input id="address" name="address" autocomplete="street-address">
+
+          <label class="label" for="phone">Mobile</label>
+          <input id="phone" name="phone" inputmode="tel" autocomplete="tel">
+        </section>
+      </div>
+
+      <div class="actions">
+        <button type="button" class="btn" id="btnCancel">Cancel</button>
+        <button type="submit" class="btn btn-primary" id="btnSave">Save</button>
+      </div>
+    </form>
+
+    <!-- My Submissions -->
+    <section aria-labelledby="my-submissions-title">
+      <h2 id="my-submissions-title" class="section-title">My Submissions</h2>
+      <div class="cards-grid" role="list">
+        <article class="card card--submitted" role="listitem">
+          <img src="https://placehold.co/284x129" alt="Artwork preview" class="card__media" />
+          <div class="card__row">
+            <div class="card__text">
+              <h3 class="card__title">Artwork Title</h3>
+              <p class="card__meta">Date of Submission</p>
+            </div>
+            <span class="badge badge--gray">Status</span>
+          </div>
+        </article>
+        <article class="card card--submitted" role="listitem">
+          <img src="https://placehold.co/284x129" alt="Artwork preview" class="card__media" />
+          <div class="card__row">
+            <div class="card__text">
+              <h3 class="card__title">Artwork Title</h3>
+              <p class="card__meta">Date of Submission</p>
+            </div>
+            <span class="badge badge--gray">Status</span>
+          </div>
+        </article>
+        <article class="card card--submitted" role="listitem">
+          <img src="https://placehold.co/284x129" alt="Artwork preview" class="card__media" />
+          <div class="card__row">
+            <div class="card__text">
+              <h3 class="card__title">Artwork Title</h3>
+              <p class="card__meta">Date of Submission</p>
+            </div>
+            <span class="badge badge--gray">Status</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="../../shared/js/loadComponents.js"></script>
+  <script src="./profile-edit.js" defer></script>
+</body>
+</html>

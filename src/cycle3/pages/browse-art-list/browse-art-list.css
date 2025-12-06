@@ -1,0 +1,327 @@
+@import url("../../components/pagination/pagination.css");
+
+/*
+    browse-art-list.css
+    -------------------
+    Page-specific styles for the collection browse view.
+    Notes:
+    - `.gallery-grid` is used by `browse-art-list.js` to insert item cards.
+    - `#search-filter-placeholder` hosts a small search component which the
+        JS loader wires into the page; several selectors below override that
+        component to fit the page layout.
+    - Pagination styles are imported from the shared component at the top.
+*/
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    padding-top: calc(var(--navbar-height, 80px) - 12px);
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.page-title h1 {
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.page-title p {
+    font-size: 1.1rem;
+    color: #7f8c8d;
+}
+
+.search-filter-section {
+    background: transparent;
+    padding: 0;
+    margin-bottom: 3rem;
+    overflow: visible;
+}
+
+.filter-container {
+    background: #fcfcfc;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+#search-filter-placeholder .filter-dropdown {
+    display: none !important;
+}
+#search-filter-placeholder .search-bar-wrapper,
+#search-filter-placeholder .search-bar-container {
+    width: 100% !important;
+    max-width: none !important;
+}
+#search-filter-placeholder .search-bar-wrapper { width: 550px !important; max-width: 100% !important; }
+#search-filter-placeholder .search-input-box {
+    flex: 1 1 auto !important;
+    width: 100% !important;
+}
+#search-filter-placeholder .search-input-box input {
+    padding-left: 18px !important;
+}
+#search-filter-placeholder .icon-button {
+    right: 10px !important;
+}
+
+.filters {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between; 
+    max-width: 1160px; 
+    margin: 0 auto;
+}
+
+.search-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 1 600px;
+    min-width: 400px;
+}
+
+.search-center .search-bar-wrapper { margin-top: 16px; width: 600px; max-width: 100%; }
+
+/* Inline result count displayed next to the search input */
+/* result-count styling (shown above gallery when searching or filters applied) */
+.result-count {
+    color: var(--muted, #7f8c8d);
+    font-size: 0.95rem;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-top: -6px;
+    flex: 0 0 auto;
+    margin-left: 0.25rem;
+}
+
+.filter-group label {
+    font-size: 0.75rem;
+    font-weight: 350;
+    color: #555;
+    margin-top: -10px;
+    margin-bottom: 1px;
+}
+
+.filter-select {
+    padding: 8px 10px;
+    border: 1px solid var(--border, #ccc);
+    border-radius: 8px;
+    font-size: 0.88rem;
+    background: #fff;
+    height: var(--input-height, 40px);
+    display: inline-flex;
+    align-items: center;
+    min-width: 115px;
+    width: 115px;
+    cursor: pointer;
+    color: #111;
+    /* Flatten native control look across browsers (esp. Safari) */
+    box-shadow: none !important;
+    text-shadow: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    appearance: none !important;
+    background-color: #fff !important;
+    background-clip: padding-box;
+    /* Custom chevron to replace native arrow */
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23111' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 9l6 6 6-6'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 10px center;
+    background-size: 14px 14px;
+    padding-right: 32px; /* space for chevron */
+}
+
+.filter-select:focus {
+    outline: 2px solid var(--primary, #3b82f6);
+    outline-offset: 1px;
+}
+
+/* Extra specificity to win over UA styles */
+.filters .filter-group .filter-select {
+    background-color: #fff !important;
+    color: #111 !important;
+    box-shadow: none !important;
+}
+
+/* Hide legacy arrow in old IE/Edge */
+select.filter-select::-ms-expand { display: none; }
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.pagination {
+    justify-content: center; 
+    gap: 14px; 
+    padding: 1.25rem 0; 
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#pageNumbers {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+}
+
+.pagination .pagination-btn { 
+    padding: 0 14px;
+}
+
+.page-number {
+    min-width: 40px;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .pagination { padding: 0.75rem 0; gap: 8px; }
+    #pageNumbers { gap: 6px; }
+    .page-number { min-width: 34px; height: 34px; }
+}
+
+@media (max-width: 1200px) {
+    .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+    .filters { gap: 0.75rem; }
+    .filter-select { min-width: 105px; width: 105px; font-size: 0.85rem; padding: 8px 8px; }
+    .filter-group { margin-left: 0.2rem; }
+}
+
+@media (max-width: 1024px) {
+    .filters { gap: 0.5rem; }
+    .filter-select { min-width: 95px; width: 95px; font-size: 0.82rem; padding: 8px 6px; }
+    .filter-group { margin-left: 0.15rem; }
+}
+
+@media (max-width: 900px) {
+    .filters { flex-wrap: wrap; gap: 0.75rem; justify-content: center; }
+    .search-center { justify-content: center; width: 100%; flex-basis: auto; min-width: 0; }
+    .filter-group { flex: 0 1 auto; }
+    .filter-select { min-width: 120px; width: 120px; }
+    .container { padding-top: calc(var(--navbar-height, 80px) + 24px); }
+    .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+.card {
+    display: block;
+    width: 100%;
+    margin: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #fff;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.card .card__media {
+    width: 100%;
+    display: block;
+}
+
+.art-card-image img {
+    width: 100%;
+    height: auto;
+    display:block;
+}
+
+.art-card-image .placeholder-text {
+    padding: 2rem;
+    color: white;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.card__side.art-card-content {
+    padding: 12px;
+}
+
+.card__title {
+    margin: 0 0 4px 0;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.card__meta {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.card__actions .tag {
+    display: inline-block;
+    background: #eee;
+    padding: 4px 8px;
+    margin-right: 6px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+.loading {
+    display: none;
+    text-align: center;
+    padding: 2rem;
+}
+
+.spinner {
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #3498db;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin: 0 auto 1rem;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+
+.footer-placeholder {
+    background: #34495e;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+#footer-placeholder img.footer__logo { display: inline-block; max-height: 50px; }
+#footer-placeholder.footer, .footer#footer-placeholder {
+	border-top: none;
+}
+
+@media (max-width: 768px) {
+    .filters { flex-direction: column; align-items: center; gap: 12px; }
+    .filter-group { width: 100%; display: flex; flex-direction: column; align-items: center; }
+    .filter-group .filter-select { min-width: 220px; width: 90%; max-width: 400px; }
+    .search-center { width: 100%; margin-bottom: 0.75rem; max-width: 100%; }
+    .search-center .search-bar-wrapper { max-width: 100%; width: 92%; }
+    .gallery-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+    .page-title h1 { font-size: 2rem; }
+}
+
+@media (max-width: 480px) {
+    .search-filter-section { padding: 1.5rem 1rem; }
+    .filter-group .filter-select { min-width: 200px; width: 95%; }
+    .gallery-grid { grid-template-columns: 1fr; }
+}

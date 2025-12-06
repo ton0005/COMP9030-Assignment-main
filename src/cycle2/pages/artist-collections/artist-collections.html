@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Collections </title>
+
+  <!-- Global styles -->
+  <link rel="stylesheet" href="../../shared/css/reset.css">
+  <link rel="stylesheet" href="../../shared/css/variables.css">
+  <link rel="stylesheet" href="../../shared/css/typography.css">
+  <link rel="stylesheet" href="../../shared/css/utilities.css">
+
+  <!-- Components -->
+  <link rel="stylesheet" href="../../components/navbar/navbar.css">
+  <link rel="stylesheet" href="../../components/sidebar/sidebar.css">
+  <link rel="stylesheet" href="../../components/footer/footer.css">
+
+  <!-- Page -->
+  <link rel="stylesheet" href="./artist-collections.css">
+</head>
+<body class="dashboard-page">
+  <!-- Navbar -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- Sidebar -->
+  <div id="sidebar-placeholder"></div>
+
+  <main class="main collections">
+    <header class="hero">
+      <h1>My Collections</h1>
+      <p class="lead">Create and organise sets of favourite artworks. Keep them <strong>Private</strong> or make them <strong>Public</strong> (read-only for others).</p>
+    </header>
+
+    <!-- Toolbar -->
+    <section class="toolbar card" aria-label="Collections toolbar">
+      <div class="toolbar__left">
+        <input class="search-input" type="search" placeholder="Search collections…" aria-label="Search collections" />
+      </div>
+      <div class="toolbar__right">
+        <button type="button" class="btn btn-primary" id="openNewCollection">+ New Collection</button>
+      </div>
+    </section>
+
+    <!-- Grid of collections -->
+    <section class="collections-grid" role="list">
+      <!-- Card -->
+      <article class="collection card" role="listitem">
+        <div class="thumbs" aria-hidden="true">
+          <div class="cell"></div><div class="cell"></div><div class="cell"></div>
+          <div class="cell"></div><div class="cell"></div><div class="cell"></div>
+        </div>
+        <div class="meta">
+          <h3 class="title">Desert Colours</h3>
+          <div class="row">
+            <span class="count">12 items</span>
+            <span class="badge badge--private">Private</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-ghost" aria-disabled="true" title="Design-only">Open</button>
+          <button class="btn btn-ghost" aria-disabled="true" title="Design-only">Edit</button>
+          <button class="btn btn-danger" aria-disabled="true" title="Design-only">Delete</button>
+        </div>
+      </article>
+
+      <article class="collection card" role="listitem">
+        <div class="thumbs" aria-hidden="true">
+          <div class="cell"></div><div class="cell"></div><div class="cell"></div>
+          <div class="cell"></div><div class="cell"></div><div class="cell"></div>
+        </div>
+        <div class="meta">
+          <h3 class="title">Coastal Stories</h3>
+          <div class="row">
+            <span class="count">8 items</span>
+            <span class="badge badge--public">Public</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-ghost" aria-disabled="true">Open</button>
+          <button class="btn btn-ghost" aria-disabled="true">Edit</button>
+          <button class="btn btn-danger" aria-disabled="true">Delete</button>
+        </div>
+      </article>
+
+      <article class="collection card" role="listitem">
+        <div class="thumbs" aria-hidden="true">
+          <div class="cell"></div><div class="cell"></div><div class="cell"></div>
+          <div class="cell"></div><div class="cell"></div><div class="cell"></div>
+        </div>
+        <div class="meta">
+          <h3 class="title">Night Sky</h3>
+          <div class="row">
+            <span class="count">21 items</span>
+            <span class="badge badge--private">Private</span>
+          </div>
+        </div>
+        <div class="actions">
+          <button class="btn btn-ghost" aria-disabled="true">Open</button>
+          <button class="btn btn-ghost" aria-disabled="true">Edit</button>
+          <button class="btn btn-danger" aria-disabled="true">Delete</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Empty state -->
+    <section class="empty card" hidden>
+      <h3>No collections yet</h3>
+      <p>Create your first collection to start organising favourite artworks.</p>
+      <button type="button" class="btn btn-primary" id="openNewFromEmpty">Create a Collection</button>
+    </section>
+  </main>
+
+  <!-- New collection modal-->
+  <div class="modal" id="newCollectionModal" aria-hidden="true">
+    <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="newCollectionTitle">
+      <header class="modal__header">
+        <h3 id="newCollectionTitle">New Collection</h3>
+        <button class="modal__close" type="button" aria-label="Close">&times;</button>
+      </header>
+      <div class="modal__body">
+        <label class="label" for="colName">Name</label>
+        <input id="colName" type="text" placeholder="e.g. My Favourite Murals" />
+
+        <label class="label" for="colDesc">Description</label>
+        <textarea id="colDesc" rows="3" placeholder="What is this collection about?"></textarea>
+
+        <fieldset class="vis">
+          <legend class="label">Visibility</legend>
+          <label class="radio"><input type="radio" name="vis" checked> Private</label>
+          <label class="radio"><input type="radio" name="vis"> Public</label>
+        </fieldset>
+
+        <label class="label">Cover image (optional)</label>
+        <div class="dropzone" aria-disabled="true">
+          <p>Drag & drop or click to browse</p>
+        </div>
+      </div>
+      <footer class="modal__actions">
+        <button type="button" class="btn" id="closeNewCollection">Cancel</button>
+        <button type="button" class="btn btn-primary" aria-disabled="true" title="Design-only">Create</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Page-only: just opens/closes modal; no CRUD -->
+  <script src="./artist-collections.js"></script>
+    <!-- Loader for shared components -->
+  <script type="module" src="../../shared/js/loadComponents.js"></script>
+</body>
+</html>
+
+
+<!-- #-# START COMMENT BLOCK #-#
+AI Tool used
+isla0107's Link 1
+Gave structure to build upon
+#-# END COMMENT BLOCK #-# -->

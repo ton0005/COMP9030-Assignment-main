@@ -1,0 +1,6 @@
+.search-bar-container { display: grid; grid-template-columns: var(--filter-width) 1fr 44px; align-items: center; overflow: hidden; }
+.search-bar-wrapper { display: flex; gap: 8px; width: 724px; align-items: center; }
+.search-input-box { flex: 1; display: flex; align-items: center; border: 1px solid var(--primary); border-radius: var(--radius); height: var(--input-height); background: #fff; }
+.search-input-box input { flex: 1; border: none; outline: none; padding: 0 12px; font-size: 16px; }
+.icon-button { border: none; background: none; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.search-input__field { border: 0; outline: 0; font-size: 16px; height: 100%; padding: 0 12px; color: var(--text); }

@@ -1,0 +1,100 @@
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard Overview</title>
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="../../shared/css/variables.css" />
+  <link rel="stylesheet" href="../../shared/css/reset.css" />
+  <link rel="stylesheet" href="../../shared/css/typography.css" />
+  <link rel="stylesheet" href="../../shared/css/utilities.css" />
+
+  <!-- Component CSS -->
+  <link rel="stylesheet" href="../../components/navbar/navbar.css" />
+  <link rel="stylesheet" href="../../components/sidebar/sidebar.css" />
+  <link rel="stylesheet" href="../../components/footer/footer.css" />
+
+  <!-- Page CSS -->
+  <link rel="stylesheet" href="./admin-dashboard.css" />
+
+</head>
+
+<body class="dashboard-page">
+  <!-- Navbar -->
+  <div id="navbar-placeholder"></div>
+
+  <!-- Sidebar -->
+  <div id="sidebar-placeholder"></div>
+
+  <!-- Main Content -->
+  <main class="main admin-dashboard-main-content">
+    <h1 class="admin-dashboard-title">Admin Dashboard Overview</h1>
+
+    <section class="admin-dashboard-grid-content" aria-label="Overview metrics">
+
+      <!-- Statistics -->
+      <div class="box">
+        <h3 class="box-title">Total Submissions</h3>
+        <div class="box-value">54</div>
+      </div>
+      <div class="box">
+        <h3 class="box-title">Pending Moderation</h3>
+        <div class="box-value">13</div>
+      </div>
+      <div class="box">
+        <h3 class="box-title">Approved</h3>
+        <div class="box-value">34</div>
+      </div>
+      <div class="box">
+        <h3 class="box-title">Rejected</h3>
+        <div class="box-value">1</div>
+      </div>
+
+      <div class="box">
+        <h3 class="box-title">Total Users</h3>
+        <div class="box-value">76</div>
+      </div>
+      <div class="box">
+        <h3 class="box-title">Active Artists</h3>
+        <div class="box-value">52</div>
+      </div>
+      <div class="box">
+        <h3 class="box-title">Flagged Content</h3>
+        <div class="box-value">2</div>
+      </div>
+      <div class="box">
+        <h3 class="box-title">Categories</h3>
+        <div class="box-value">5</div>
+      </div>
+
+      <!-- Charts -->
+      <div class="box chart chart-inside">
+        <h3 class="box-title">Submissions Over Time</h3>
+        <div class="chart-lines">
+          <svg viewBox="0 0 400 200" aria-label="Line chart placeholder">
+            <polyline fill="none" stroke="black" stroke-width="1"
+              points="0,150 50,120 100,130 150,90 200,110 250,60 300,80 350,40 400,70" />
+          </svg>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+  <div id="footer-placeholder"></div>
+
+  <!-- JS -->
+  <script src="./admin-dashboard.js"></script>
+  <script type="module" src="../../shared/js/loadComponents.js"></script>
+
+</body>
+
+</html>
+
+<!-- #-# START COMMENT BLOCK #-#
+AI Tool used
+kara0268's Link 1 and Link 2
+Provided efficiency in repetitive tasks
+#-# END COMMENT BLOCK #-# -->

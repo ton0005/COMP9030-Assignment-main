@@ -1,0 +1,17 @@
+.table th, .table td, .users-table th, .users-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  font-size: 16px;
+  color: var(--text);
+  vertical-align: middle;
+}
+
+.table th, .users-table th { background: var(--bg-light); font-weight: 600; }
+
+.users-table .role-badge { padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: 500; color: #fff; display: inline-block; text-align: center; min-width: 80px; }
+.users-table .role-badge.artist { background-color: #DAF0FF; color: #1D4ED8; }
+.users-table .role-badge.general { background-color: #E5E7EB; color: #374151; }
+.users-table .role-badge.admin { background-color: #FFE8D6; color: #A64A18; }
+
+.users-table th input, .users-table td input { margin: 0; transform: scale(1.2); }

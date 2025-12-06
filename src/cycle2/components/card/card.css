@@ -1,0 +1,32 @@
+.card { width: 100%; max-width: var(--container-width); border: 1px solid var(--border); border-radius: var(--radius); background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.08); overflow: hidden; }
+
+.card img { width: 100%; display: block; }
+.card-body { padding: 16px; }
+
+/* Vertical Card Desktop */
+.card--desktop { width: 360px; display: grid; grid-template-rows: auto 1fr auto; border-radius: var(--radius); overflow: hidden; margin: 0 10px; }
+.card--desktop .card__media { width: 100%; height: 220px; object-fit: cover; }
+.card--desktop .card__side { padding: 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+.card--desktop .card__text { display: flex; flex-direction: column; gap: 8px; }
+.card--desktop .card__title { font-size: 20px; font-weight: 600; }
+.card--desktop .card__meta { font-size: 14px; color: var(--text-muted); }
+.card--desktop .card__btn { align-self: start; padding: 12px 28px; font-size: 14px; }
+
+/* Mobile cards */
+.card--mobile { max-width: 684px; min-height: 203px; display: grid; grid-template-columns: 284px 1fr; }
+.card__media { width: 100%; height: 100%; object-fit: cover; }
+.card__side { padding: 30px 35px; display: grid; grid-template-rows: 1fr auto; gap: 24px; }
+.card__text { display: grid; gap: 4px; }
+.card__title { font-size: 22px; font-weight: 600; }
+.card__meta { color: var(--text-muted); }
+.card__btn { justify-self: end; display: inline-flex; gap: 10px; align-items: center; }
+
+/* Submitted / Manage cards */
+.card--submitted { max-width: 1442px; min-height: 129px; display: grid; grid-template-columns: 284px 1fr; }
+.card--manage { max-width: 1442px; min-height: 172px; display: grid; grid-template-columns: 284px 1fr; }
+.card__row { display: grid; grid-template-columns: 1fr auto; align-items: center; padding: 0 35px; }
+.card__row--manage { display: grid; grid-template-columns: 1fr auto; gap: 16px 20px; align-items: center; padding: 24px 35px; }
+.card__actions { display: flex; gap: 12px; }
+.badge { display: inline-block; padding: 3px 10px; border-radius: 30px; font-size: 12px; font-weight: 500; line-height: 20px; }
+.badge--gray { background: #637381; color: #fff; }
+.badge--primary { background: var(--primary); color: #fff; }

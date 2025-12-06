@@ -1,0 +1,139 @@
+/* ===== Keep below navbar ===== */
+:root { --nav-height: 72px; }
+@media (max-width:768px){ :root { --nav-height:56px; } }
+
+/* .main.collections{
+  margin-top:var(--nav-height);
+  padding:0 16px 32px;
+} */
+
+/* ===== Hero  =====*/
+.hero{ margin:8px 0 16px; }
+.hero .lead{ color:#555; margin-top:6px; }
+
+/* ===== Card shell ===== */
+.card{
+  background:#fff;
+  border-radius:12px;
+  padding:16px;
+  box-shadow:0 1px 0 rgba(0,0,0,.04), 0 0 0 1px rgba(0,0,0,.06);
+}
+
+/* ===== Toolbar ===== */
+.toolbar{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  margin-bottom:12px;
+}
+.search-input{
+  width:320px;
+  max-width:100%;
+  padding:.6rem .7rem;
+  border:1px solid #d0d0d0;
+  border-radius:8px;
+}
+
+/* ===== Grid ===== */
+.collections-grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fill,minmax(280px,1fr));
+  gap:12px;
+}
+
+/* ===== Collection card ===== */
+.collection .thumbs{
+  height:120px;
+  border-radius:8px;
+  overflow:hidden;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  grid-template-rows:repeat(2,1fr);
+  gap:2px;
+  background:#e9eef7;
+  margin-bottom:10px;
+}
+.collection .thumbs .cell{
+  background: linear-gradient(135deg,#dfe7ff,#f7f9ff);
+}
+.collection .meta .title{ font-size:1.05rem; }
+.collection .meta .row{
+  display:flex; align-items:center; justify-content:space-between;
+  margin-top:4px; color:#555;
+}
+.badge{
+  display:inline-flex; align-items:center; height:24px; padding:0 8px;
+  border-radius:999px; font-size:.8rem; background:#eef0f4; color:#333;
+}
+.badge--private{ background:#f3f4f6; }
+.badge--public{ background:#e7f2ff; color:#164e87; }
+
+.collection .actions{
+  display:flex; justify-content:flex-end; gap:8px; margin-top:10px;
+}
+
+/* ===== Buttons ===== */
+.btn{
+  padding:.6rem .9rem; border-radius:8px; background:#f1f3f5; border:0; cursor:pointer;
+}
+.btn:hover{ filter:brightness(.98); }
+.btn-primary{ background:var(--primary,#335dff); color:#fff; }
+.btn-primary:hover{ filter:brightness(.95); }
+.btn-ghost{ background:#f6f7f9; }
+.btn-danger{ background:#9F3427; color:#fff; }
+
+/* ===== Disabled interaction ===== */
+[aria-disabled="true"]{
+  opacity:.75; pointer-events:none; cursor:default;
+}
+
+/* ===== Empty ===== */
+.empty{ text-align:center; }
+.empty h3{ margin-bottom:6px; }
+
+/* ===== Modal =====*/
+.modal{
+  position:fixed; inset:0; background:rgba(0,0,0,.45);
+  display:none; place-items:center; padding:16px; z-index:1000;
+}
+.modal.is-open{ display:grid; }
+.modal__content{
+  width:min(560px,100%); background:#fff; border-radius:12px;
+  box-shadow:0 10px 28px rgba(0,0,0,.2); overflow:hidden;
+}
+.modal__header{
+  display:flex; align-items:center; justify-content:space-between;
+  padding:14px 16px; border-bottom:1px solid #eceff4;
+}
+.modal__close{
+  background:transparent; border:0; font-size:28px; line-height:1; cursor:pointer;
+}
+.modal__body{ padding:14px 16px; }
+.modal__actions{
+  display:flex; justify-content:flex-end; gap:10px; padding:14px 16px;
+  border-top:1px solid #eceff4;
+}
+
+/* ===== Form bits in modal ===== */
+.label{ display:block; margin:.5rem 0 .25rem; font-weight:600; }
+.modal__body input, .modal__body textarea{
+  width:100%; padding:.6rem .7rem; border:1px solid #d0d0d0; border-radius:8px; box-sizing:border-box;
+}
+.vis{ margin-top:8px; }
+.vis .radio{ margin-right:12px; display:inline-flex; gap:6px; align-items:center; }
+.dropzone{
+  margin-top:8px; border:2px dashed #cfcfcf; border-radius:12px; background:#fafafa;
+  display:grid; place-items:center; padding:20px; color:#666;
+}
+
+/* ===== Toolbar layout pieces  =====*/
+.toolbar__left{ flex:1; }
+.toolbar__right{ flex:0; }
+
+
+/* #-# START COMMENT BLOCK #-#
+AI Tool used
+isla0107's Link 1
+Provided a structure aligned with html file to start with
+#-# END COMMENT BLOCK #-# */

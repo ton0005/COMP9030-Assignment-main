@@ -1,0 +1,99 @@
+/* Admin Alerts page styling to match Admin Dashboard */
+
+.page-intro { margin: 0.25rem 0 1rem; color: var(--text); }
+
+/* Preferences card */
+.prefs-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.prefs-row {
+  display: grid;
+  grid-template-columns: 2fr auto auto;
+  align-items: center;
+  column-gap: 16px; /* add space between label, In‑app, Email */
+  border: 1px solid #e1e8ed;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.prefs-row__label { font-weight: 600; }
+.prefs-row__option {
+  color: #4b5563;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px; /* spacing between checkbox and text */
+  justify-self: center;
+  text-align: center;
+  padding: 6px 8px; /* breathing room around option */
+  min-width: 120px; /* align widths for consistent spacing */
+}
+
+.actions-row { margin-top: 12px; display: flex; justify-content: flex-end; }
+
+/* Notifications list */
+.notices-list { margin-top: 8px; }
+.notice {
+  border: 1px solid #e1e8ed;
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 8px 0;
+  display: block;
+  transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+.notice[role="link"] { cursor: pointer; }
+
+/* Hover/focus: light blue like Facebook */
+.notice:hover,
+.notice:focus {
+  background: #eaf3ff !important;
+  outline: none;
+}
+
+/* Unread notifications: persistent light blue background */
+.notice--unread {
+  background: #eaf3ff !important;
+  border-color: #d0e8ff !important;
+}
+
+.notice--unread:hover,
+.notice--unread:focus {
+  background: #d7ecff !important;
+  border-color: #c0e0ff !important;
+}
+
+/* Ensure keyboard focus is visible */
+.notice:focus { 
+  box-shadow: 0 0 0 3px rgba(66,133,244,0.15) !important; 
+}
+.notice .meta { color: #6b7280; font-size: 12px; }
+.notice__title { font-weight: 700; margin-bottom: 4px; }
+.notice__title-row { display:flex; align-items:center; justify-content:space-between; gap: 10px; }
+.notice__desc { margin-top: 6px; color: #374151; }
+.notice__actions { margin-top: 10px; }
+
+/* Modal (reusing patterns similar to art-detail-page) */
+.modal{position:fixed;inset:0;display:none;z-index:1000;}
+.modal.open{display:flex;align-items:center;justify-content:center}
+.modal__backdrop{position:absolute;inset:0;background:rgba(0,0,0,.35)}
+.modal__content{position:relative;z-index:1;max-width:420px;width:100%;margin:0 16px;background:#fff;border-radius:12px;box-shadow:0 20px 40px rgba(0,0,0,.2);overflow:auto;max-height:calc(100vh - 32px)}
+.modal__header{display:flex;align-items:center;justify-content:space-between;padding:14px 16px;border-bottom:1px solid #eee}
+.modal__close{background:none;border:0;font-size:22px;line-height:1;padding:6px;cursor:pointer}
+.modal__body{padding:16px}
+.modal__actions{display:flex;justify-content:flex-end;padding:0 16px 16px}
+
+@media (max-width: 700px){
+  .prefs-row { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .prefs-row__option { justify-self: center; }
+}
+
+/* Make the preferences card wider on desktop to fit nicely */
+.admin-dashboard-grid-content .box[aria-labelledby="prefs-title"] {
+  grid-column: 1 / -1;
+}

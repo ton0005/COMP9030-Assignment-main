@@ -1,0 +1,22 @@
+:root {
+  --primary: #324ED8;
+  --hero: #A64A18;
+  --danger: #b40000;
+  --disabled-bg: #E5E7EB;
+  --disabled-text: #6B7280;
+  --text: #111928;
+  --text-muted: #637381;
+  --border: #DFE4EA;
+  --border-secondary: #B0BAEA;
+  --bg-light: #F9FAFB;
+  --radius: 8px;
+  --font: 'Inter', sans-serif;
+  --navbar-height: 80px;
+  --footer-height: 220px;
+  --input-height: 48px;
+  --container-width: 1300px;
+
+  /* new */
+  --control-width: 724px;
+  --filter-width: 192px;
+}

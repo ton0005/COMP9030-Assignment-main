@@ -1,0 +1,145 @@
+<header class="navbar">
+	<div class="navbar__container">
+		<!-- Hamburger Menu -->
+		<button
+			class="navbar__hamburger"
+			aria-label="Toggle menu"
+		>
+			<svg
+				xmlns="http://www.w3.org/2000/svg"
+				width="24"
+				height="24"
+				fill="none"
+				stroke="#000"
+				stroke-width="2"
+			>
+				<line
+					x1="3"
+					y1="6"
+					x2="21"
+					y2="6"
+				/>
+				<line
+					x1="3"
+					y1="12"
+					x2="21"
+					y2="12"
+				/>
+				<line
+					x1="3"
+					y1="18"
+					x2="21"
+					y2="18"
+				/>
+			</svg>
+		</button>
+
+		<!-- Logo -->
+		<img
+			src="./shared/assets/logo.webp"
+			alt="Logo"
+			class="navbar__logo"
+		/>
+
+		<!-- Desktop Links -->
+		<nav class="navbar__links">
+			<a href="/src/cycle2/index.html">Home</a>
+			<a href="/src/cycle2/pages/about-us/about-us.html">About Us</a>
+			<a href="/src/cycle2/pages/browse-art-list/browse-art-list.html">Gallery</a>
+			<!-- <a href="#">Artists</a> -->
+			<a href="/src/cycle2/pages/usage-guidelines/usage-guidelines.html">Usage Guidelines</a>
+			<a href="/src/cycle2/pages/disclaimer/disclaimer.html">Ethical Considerations</a>
+			<a href="/src/cycle2/pages/contact-us/contact-us.html">Contact Us</a>
+		</nav>
+
+		<!-- Desktop Actions -->
+		<div class="navbar__actions">
+			<!-- Logged-out -->
+			<a
+				href="/src/cycle2/pages/login/login.html"
+				class="login navbar-action navbar__actions-logged-out"
+				>Login</a
+			>
+
+			<!-- Submit is always visible -->
+			<button
+				class="btn btn-primary navbar-action"
+				id="submit-artwork-btn"
+			>
+				Submit an Artwork
+			</button>
+
+			<!-- Logged-in -->
+			<button
+				class="btn navbar-action navbar__actions-logged-in"
+				id="dashboardToggle"
+			>
+				Go to Dashboard
+			</button>
+		</div>
+
+		<div class="navbar__avatar navbar__actions-logged-in">
+			<img
+				src="./shared/assets/user-profile.jpg"
+				alt="Avatar"
+				class="avatar-img"
+			/>
+			<div class="avatar-dropdown">
+				<a href="#">Edit Profile</a>
+				<a
+					href="#"
+					class="logout-link"
+					>Logout</a
+				>
+			</div>
+		</div>
+
+		<!-- Mobile Panel -->
+		<div class="navbar__mobile-panel">
+			<nav class="mobile-links">
+				<a href="/src/cycle2/index.html">Home</a>
+				<a href="/src/cycle2/pages/about-us/about-us.html">About Us</a>
+				<a href="/src/cycle2/pages/browse-art-list/browse-art-list.html">Gallery</a>
+				<!-- <a href="#">Artists</a> -->
+				<a href="/src/cycle2/pages/usage-guidelines/usage-guidelines.html">Usage Guidelines</a>
+				<a href="/src/cycle2/pages/disclaimer/disclaimer.html">Ethical Considerations</a>
+				<a href="/src/cycle2/pages/contact-us/contact-us.html">Contact Us</a>
+			</nav>
+
+			<div class="mobile-actions">
+				<!-- Logged-out -->
+				<div class="mobile-actions-logged-out">
+					<a
+						href="/src/cycle2/pages/login/login.html"
+						class="login"
+						>Login</a
+					>
+				</div>
+
+				<!-- Submit always visible -->
+				<button
+					class="btn btn-primary"
+					id="submit-artwork-btn"
+				>
+					Submit an Artwork
+				</button>
+
+				<!-- Logged-in -->
+				<div class="mobile-actions-logged-in">
+					<button
+						class="btn navbar-action"
+						id="dashboardToggleMobile"
+					>
+						Go to Dashboard
+					</button>
+				</div>
+			</div>
+		</div>
+	</div>
+</header>
+
+<!-- #-# START COMMENT BLOCK #-#
+AI Tool used
+dima0050's Link 1
+Offered sample navigation structure
+#-# END COMMENT BLOCK #-# -->

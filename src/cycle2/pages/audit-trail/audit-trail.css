@@ -1,0 +1,382 @@
+
+
+
+:root {
+  /* Adjust this to your real fixed navbar height */
+  --nav-height: 72px;
+
+  --radius: 10px;
+  --border: #e6e8ee;
+  --text: #2f3a4b;
+  --muted: #6b7280;
+  --bg: #ffffff;
+  --bg-alt: #f7f8fb;
+  --primary: #335dff;
+  --primary-600: #2a4bd8;
+  --danger: #9F3427;
+  --success: #0e9f6e;
+
+  --shadow-0: 0 0 0 1px rgba(0,0,0,.06);
+  --shadow-1: 0 1px 0 rgba(0,0,0,.04);
+
+  --content-max: 1200px;
+}
+
+@media (max-width: 768px){
+  :root { --nav-height: 56px; }
+}
+
+/* =========================================================
+   1) Page spacing (header/footer alignment)
+   ========================================================= */
+
+body.audit-trail main,
+main.audit-trail-main,
+main.admin-history-main,
+.audit-trail-container {
+
+  margin-top: calc(var(--nav-height) + 20px) !important;
+  padding-top: 4px;
+
+
+  padding-bottom: 72px;
+}
+
+
+#navbar-admin-placeholder + main {
+  margin-top: calc(var(--nav-height) + 20px) !important;
+}
+
+
+footer.footer,
+.footer {
+  margin-top: 40px !important;
+}
+
+/* =========================================================
+   2) Page wrapper & common blocks
+   ========================================================= */
+
+.page-head,
+.history {
+  max-width: var(--content-max);
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+.page-title {
+  font-size: clamp(24px, 2.6vw, 32px);
+  font-weight: 800;
+  color: var(--text);
+  margin: 6px 0 4px;
+}
+
+.muted,
+.text-muted {
+  color: var(--muted);
+}
+
+.head-actions {
+  margin-top: 8px;
+}
+
+.card,
+.history.card {
+  background: var(--bg);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-1), var(--shadow-0);
+  border: 1px solid var(--border);
+  padding: 16px;
+  margin-top: 16px;
+}
+
+
+a.btn.back-link,
+a.audit-back,
+.page-head a.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+/* =========================================================
+   3) Controls (buttons, selects)
+   ========================================================= */
+
+.btn {
+  appearance: none;
+  border: 0;
+  border-radius: 8px;
+  background: #f1f3f5;
+  color: var(--text);
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter .15s ease, transform .02s ease, box-shadow .15s ease;
+  box-shadow: var(--shadow-1);
+}
+.btn:hover { filter: brightness(.98); }
+.btn:active { transform: translateY(1px); }
+.btn[disabled] {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+.btn-primary:hover { filter: brightness(.95); }
+
+.btn-danger {
+  background: var(--danger);
+  color: #fff;
+}
+.btn-success {
+  background: var(--success);
+  color: #fff;
+}
+
+.select,
+select.select,
+select {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: #fff;
+  padding: 10px 12px;
+  min-width: 200px;
+  font: inherit;
+  color: var(--text);
+}
+
+/* =========================================================
+   4) History layout (list + diff)
+   ========================================================= */
+
+.history__header {
+  margin-bottom: 12px;
+}
+
+.history__grid {
+  display: grid;
+  grid-template-columns: 320px 1fr; 
+  gap: 16px;
+}
+
+@media (max-width: 1024px){
+  .history__grid { grid-template-columns: 1fr; }
+}
+
+
+.history__list {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.history__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+  background: #fafbff;
+}
+
+.timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.timeline__item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  padding: 12px;
+  border-bottom: 1px solid var(--border);
+}
+.timeline__item:last-child { border-bottom: 0; }
+
+.timeline__pick {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.timeline__pick .cmp {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary);
+}
+
+.timeline__btn {
+  border: 1px solid var(--border);
+  background: #fff;
+  color: var(--text);
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.timeline__btn:hover { background: #f7f8fb; }
+
+.timeline__meta {
+  min-width: 0;
+}
+
+.timeline__title {
+  font-weight: 700;
+  color: var(--text);
+}
+
+.timeline__sub {
+  margin: 2px 0;
+  font-size: 13px;
+  color: var(--muted);
+  word-break: break-word;
+}
+
+
+.history__diff {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+}
+
+.diff__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.diff__title {
+  font-weight: 700;
+  color: var(--text);
+  margin: 0;
+}
+
+.diff__legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.legend {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend::before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 10px;
+  border-radius: 3px;
+  border: 1px solid #d5d8e1;
+  background: #eee;
+}
+
+.legend--add::before { background: #e9f9ef; }
+.legend--del::before { background: #ffecec; }
+
+.diff__body {
+  background: var(--bg-alt);
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  padding: 12px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 14px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.diff__section {
+  margin-bottom: 12px;
+}
+.diff__section h4 {
+  margin: 0 0 6px;
+  font-size: 14px;
+  color: var(--text);
+}
+.diff__field {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+/* Inline diff tokens created by JS (ins/del) */
+.diff__field ins {
+  background: #e9f9ef;
+  text-decoration: none;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+.diff__field del {
+  background: #ffecec;
+  text-decoration: line-through;
+  border-radius: 3px;
+  padding: 0 2px;
+}
+
+/* Rollback area */
+.rollback {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.rollback .label {
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* =========================================================
+   5) Utilities
+   ========================================================= */
+
+.hr {
+  height: 1px;
+  background: var(--border);
+  border: 0;
+  margin: 12px 0;
+}
+
+.m-0 { margin: 0; }
+.mb-4 { margin-bottom: 4px; }
+.mb-8 { margin-bottom: 8px; }
+.mb-12 { margin-bottom: 12px; }
+.mt-8 { margin-top: 8px; }
+
+.audit-bottom-spacer { height: 40px; }
+
+/* =========================================================
+   6) Small-screen tweaks
+   ========================================================= */
+
+@media (max-width: 640px){
+  .timeline__item {
+    grid-template-columns: 1fr;
+  }
+  .timeline__pick {
+    order: 2;
+    justify-content: flex-start;
+  }
+  .timeline__meta {
+    order: 1;
+  }
+  .select { min-width: 0; width: 100%; }
+}

@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us</title>
+
+  <!-- Shared CSS -->
+  <link rel="stylesheet" href="../../shared/css/reset.css" />
+  <link rel="stylesheet" href="../../shared/css/variables.css" />
+  <link rel="stylesheet" href="../../shared/css/typography.css" />
+  <link rel="stylesheet" href="../../shared/css/utilities.css" />
+
+  <!-- Components CSS -->
+  <link rel="stylesheet" href="../../components/navbar/navbar.css" />
+  <link rel="stylesheet" href="../../components/footer/footer.css" />
+
+  <!-- Page CSS -->
+  <link rel="stylesheet" href="./contact-us.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <div id="navbar-placeholder"></div>
+
+  <main class="main contact">
+    <header class="hero">
+      <h1 id="page-title">Contact Us</h1>
+      <p class="lead">Questions, feedback, or collaboration ideas? Send us a message.</p>
+    </header>
+
+    <section class="contact-grid">
+      <!-- Contact info card -->
+      <aside class="card info">
+        <h2>Reach us</h2>
+        <ul class="list">
+          <li><strong>Email:</strong> hello@humanfactor.example</li>
+          <li><strong>Phone:</strong> +61 4 1234 5678</li>
+          <li><strong>Address:</strong> 63 Raglan Ave, Felixstow, SA 5070</li>
+        </ul>
+
+        <!-- Map placeholder --> 
+        <div class="map-shell">
+        <div id="contact-map" class="map-embed" aria-label="Interactive map"></div>
+        <input type="hidden" id="map-lat" name="latitude" />
+        <input type="hidden" id="map-lng" name="longitude" />
+        </div>
+
+      <!-- Form card -->
+      <section class="card form-card">
+        <h2>Send a message</h2>
+
+        <form id="contactForm" novalidate>
+          <label class="label" for="name">Your Name</label>
+          <input id="name" name="name" autocomplete="name" required />
+
+          <label class="label" for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required />
+
+          <label class="label" for="subject">Subject (optional)</label>
+          <input id="subject" name="subject" />
+
+          <label class="label" for="message">Message</label>
+          <textarea id="message" name="message" rows="6" required></textarea>
+
+          <div class="errors" id="formErrors" aria-live="polite"></div>
+
+          <div class="actions">
+            <button type="reset" class="btn">Clear</button>
+            <button type="submit" class="btn btn-primary">Send</button>
+          </div>
+        </form>
+      </section>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Shared component loader -->
+  <script type="module" src="../../shared/js/loadComponents.js"></script>
+  <!-- Page JS -->
+  <script src="./contact-us.js"></script>
+  <!-- Leaflet CSS/JS -->
+<link
+  rel="stylesheet"
+  href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  crossorigin=""
+/>
+<script
+  src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+  crossorigin=""
+></script>
+
+<script>
+  (function () {
+    // Default place for now
+    var DEFAULT = { lat: -34.8921, lng: 138.6600 };
+
+    // Create Leaflet Map
+    var map = L.map('contact-map', {
+      scrollWheelZoom: false,   
+      dragging: true
+    }).setView([DEFAULT.lat, DEFAULT.lng], 14);
+
+    // Tiles
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(map);
+
+    // Draggable marker
+    var marker = L.marker([DEFAULT.lat, DEFAULT.lng], { draggable: true }).addTo(map);
+
+    var latEl = document.getElementById('map-lat');
+    var lngEl = document.getElementById('map-lng');
+
+    function writeHidden(latlng) {
+      if (latEl) latEl.value = latlng.lat.toFixed(6);
+      if (lngEl) lngEl.value = latlng.lng.toFixed(6);
+    }
+
+    writeHidden(marker.getLatLng());
+    marker.on('dragend', function (e) {
+      writeHidden(e.target.getLatLng());
+    });
+
+    map.on('click', function (e) {
+      marker.setLatLng(e.latlng);
+      writeHidden(e.latlng);
+    });
+
+    setTimeout(function () { map.invalidateSize(); }, 0);
+  })();
+</script>
+
+</body>
+</html>
+
+<!-- #-# START COMMENT BLOCK #-#
+AI Tool used
+isla0107's Link 1
+Gave structure to build upon
+#-# END COMMENT BLOCK #-# -->

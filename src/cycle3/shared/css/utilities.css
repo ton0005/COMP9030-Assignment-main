@@ -1,0 +1,119 @@
+.text-center { text-align: center; }
+
+/* Buttons */
+.btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 500;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-hero { background: var(--hero); color: #fff; }
+.btn-disabled { background: var(--disabled-bg); color: var(--disabled-text); cursor: not-allowed; }
+.btn-large { width: 280px; }
+.btn-danger { background: #9F3427; color: #fff; }
+.btn-small { padding: 8px 16px; font-size: 14px; }
+.btn:hover:not(:disabled) { opacity: 0.9; }
+.btn-text { display: inline-block; }
+
+/* Icons */
+.icon { width: 20px; height: 20px; stroke: currentColor; }
+
+/* Utility spacing and layout tweaks can go here */
+
+/* Utility classes for layout & spacing */
+
+/* Text alignment */
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+/* Flexbox helpers */
+.flex { display: flex; }
+.flex-center { display: flex; align-items: center; justify-content: center; }
+.flex-between { display: flex; justify-content: space-between; align-items: center; }
+.flex-col { display: flex; flex-direction: column; }
+
+/* Margin & padding helpers */
+.m-0 { margin: 0 !important; }
+.m-1 { margin: 0.25rem !important; }
+.m-2 { margin: 0.5rem !important; }
+.m-4 { margin: 1rem !important; }
+.mt-1 { margin-top: 0.25rem !important; }
+.mb-2 { margin-bottom: 0.5rem !important; }
+.p-0 { padding: 0 !important; }
+.p-2 { padding: 0.5rem !important; }
+.p-4 { padding: 1rem !important; }
+
+/* Width & height helpers */
+.w-full { width: 100% !important; }
+.h-full { height: 100% !important; }
+.max-w-full { max-width: 100% !important; }
+
+/* Display helpers */
+.d-block { display: block !important; }
+.d-inline-block { display: inline-block !important; }
+.d-none { display: none !important; }
+
+/* Shift main content when sidebar is active */
+@media (min-width: 768px) {
+  body.dashboard-active .main {
+    margin-left: 260px;
+    transition: margin 0.3s ease;
+  }
+}
+
+/* ======== HIDE FOOTER ON DASHBOARD ======== */
+body.dashboard-active footer.footer {
+  display: none;
+}
+
+/* Show sidebar when dashboard is active */
+body.dashboard-active .sidebar,
+.sidebar.open {
+  transform: translateX(0);
+}
+
+/* Default Go to Dashboard button */
+#dashboardToggle,
+#dashboardToggleMobile {
+  background-color: var(--hero); /* your normal hero color */
+  color: #fff;
+}
+
+/* Exit Dashboard state */
+#dashboardToggle.exit-dashboard,
+#dashboardToggleMobile.exit-dashboard {
+  background-color: #54250c; /* new color for Exit Dashboard */
+  color: #fff;
+}
+
+/* Hide components until loaded */
+#navbar-placeholder,
+#sidebar-placeholder,
+#footer-placeholder {
+  opacity: 0;
+  transition: opacity 0.1s ease-in-out; /* smooth fade */
+}
+
+/* When loaded, fade in */
+#navbar-placeholder.loaded,
+#sidebar-placeholder.loaded,
+#footer-placeholder.loaded {
+  opacity: 1;
+}
+
+.info-pages-divider {
+  border: none;
+  height: 2px;
+  background: rgba(0,0,0,0.1);
+  margin: 32px 0;
+  border-radius: 1px;
+}

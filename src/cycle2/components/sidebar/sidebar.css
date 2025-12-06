@@ -1,0 +1,49 @@
+.sidebar {
+  position: fixed;
+  left: 0;
+  width: 260px;
+  height: 100vh;
+  background: #2D3748;
+  color: #F9FAFB;
+  border-right: 1px solid #4B5563;
+  box-shadow: 2px 0 6px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  z-index: 999;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  top: var(--navbar-height);
+  max-height: calc(100vh - var(--navbar-height));
+  overflow-y: auto;
+}
+
+.sidebar.open { transform: translateX(0); }
+.sidebar__header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.sidebar__title { font-size: 20px; font-weight: 600; color: white; }
+.sidebar__nav ul { list-style: none; padding: 0; margin: 0; }
+.sidebar__nav li { margin: 8px 0; }
+.sidebar__nav a {
+  text-decoration: none;
+  color: #E5E7EB;
+  font-weight: 500;
+  font-size: 16px;
+  display: block;
+  padding: 8px 12px;
+  border-radius: var(--radius);
+  transition: background 0.2s;
+}
+.sidebar__nav a:hover { background: #4B5563; }
+.sidebar__section-title { font-size: 14px; font-weight: 600; margin: 16px 0 8px; color: #9CA3AF; }
+
+@media (max-width: 760px) {
+  .sidebar {
+    display: none !important;
+  }
+}
+
+/* #-# START COMMENT BLOCK #-#
+AI Tool used
+dima0050's Link 2
+Provided efficiency in repetitive tasks
+#-# END COMMENT BLOCK #-# */

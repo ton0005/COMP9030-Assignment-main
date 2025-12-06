@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <link rel="stylesheet" href="../../shared/css/variables.css"/>
+  <link rel="stylesheet" href="../../shared/css/reset.css"/>
+  <link rel="stylesheet" href="../../shared/css/typography.css"/>
+  <link rel="stylesheet" href="../../shared/css/utilities.css"/>
+  <link rel="stylesheet" href="./login.css"/>
+</head>
+<body class="login-body">
+  <main class="login-page">
+    <div class="image-container">
+      <img src="../../shared/assets/logo.webp" alt="Indigenous Art Atlas Logo" class="responsive-image">
+    </div>
+    <h1>Welcome Back</h1>
+    <p class="text-small">Please enter your credentials to continue.</p>
+
+    <form id="login-form">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Enter username" required />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <div class="form-group password-wrapper">
+          <div class="password-input">
+            <input type="password" id="password" placeholder="Enter password" required />
+            <button type="button" class="toggle-password" data-target="password" aria-label="Toggle password visibility">
+              <!-- default: eye icon -->
+              <svg class="icon-eye" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Forgot Password -->
+      <p class="text-small forgot-password">
+        <a href="../reset-password/reset-password.html">Forgot Password?</a>
+      </p>
+
+      <button type="submit" class="btn btn-primary login-btn">Login</button>
+    </form>
+
+    <div id="login-error" class="error-msg"></div>
+
+    <p class="text-small" style="margin-top:16px;">
+      Don’t have an account? 
+      <a href="../../pages/register/register.html">Register here</a>
+    </p>
+  </main>
+
+  <script type="module" src="./login.js"></script>
+</body>
+</html>
+
+
+<!-- #-# START COMMENT BLOCK #-#
+AI Tool used
+dima0050's Link 1
+Gave structure to build upon
+#-# END COMMENT BLOCK #-# -->

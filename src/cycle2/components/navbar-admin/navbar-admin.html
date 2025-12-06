@@ -1,0 +1,59 @@
+<header class="navbar">
+	<div class="navbar__container">
+		<!-- Hamburger Menu -->
+		<button class="navbar__hamburger" aria-label="Toggle menu">
+			<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="#000" stroke-width="2">
+				<line x1="3" y1="6" x2="21" y2="6" />
+				<line x1="3" y1="12" x2="21" y2="12" />
+				<line x1="3" y1="18" x2="21" y2="18" />
+			</svg>
+		</button>
+
+		<!-- Logo -->
+		<img src="./shared/assets/logo.webp" alt="Logo" class="navbar__logo" />
+
+		<!-- Desktop Links -->
+		<nav class="navbar__links">
+			<a href="/src/cycle2/pages/admin-dashboard/admin-dashboard.html" class="active">Dashboard</a>
+			<a href="/src/cycle2/pages/admin-submissions-review/admin-submissions-review.html">Submissions Review</a>
+			<a href="/src/cycle2/pages/admin-user-management/admin-user-management.html">User Management</a>
+			<a href="/src/cycle2/pages/admin-category-tag-management/admin-category-tag-management.html">Category/Tag Management</a>
+			<a href="/src/cycle2/pages/admin-sensitive-regions/admin-sensitive-regions.html">Sensitive Regions</a>
+		</nav>
+
+		<!-- Desktop Actions -->
+		<div class="navbar__actions">
+
+			<!-- Logout -->
+			<button class="btn btn-primary navbar-action" id="submit-artwork-btn">
+				Logout
+			</button>
+		</div>
+
+		<div class="navbar__avatar navbar__actions-logged-in">
+			<img src="./shared/assets/user-profile.jpg" alt="Avatar" class="avatar-img" />
+			<div class="avatar-dropdown">
+				<a href="#" class="logout-link">Logout</a>
+			</div>
+		</div>
+
+		<!-- Mobile Panel -->
+		<div class="navbar__mobile-panel">
+			<nav class="mobile-links">
+				<a href="/src/cycle2/pages/admin-dashboard/admin-dashboard.html" class="active">Dashboard</a>
+				<a href="/src/cycle2/pages/admin-submissions-review/admin-submissions-review.html">Submissions Review</a>
+				<a href="/src/cycle2/pages/admin-user-management/admin-user-management.html">User Management</a>
+				<a href="/src/cycle2/pages/admin-category-tag-management/admin-category-tag-management.html">Category/Tag Management</a>
+				<a href="/src/cycle2/pages/admin-sensitive-regions/admin-sensitive-regions.html">Sensitive Regions</a>
+			</nav>
+
+			<div class="mobile-actions">
+
+				<!-- Logout -->
+				<button class="btn btn-primary" id="submit-artwork-btn">
+					Logout
+				</button>
+			</div>
+		</div>
+	</div>
+</header>

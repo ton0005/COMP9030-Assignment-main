@@ -1,0 +1,122 @@
+/* Global element styles */
+
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: var(--font);
+  color: var(--text);
+  line-height: 1.5;
+  background: #fff;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  margin: 0 0 1rem 0;
+  font-weight: 600;
+  color: var(--text);
+}
+
+h1 { font-size: 32px; }
+h2 { font-size: 28px; }
+h3 { font-size: 24px; }
+h4 { font-size: 20px; }
+h5 { font-size: 18px; }
+h6 { font-size: 16px; }
+
+/* Paragraphs and text */
+p {
+  margin: 0 0 1rem 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+small, .text-small {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* Lists */
+ul, ol {
+  margin: 0 0 1rem 1.5rem;
+  padding: 0;
+}
+
+li {
+  margin-bottom: 0.5rem;
+}
+
+/* Sections */
+section.section {
+  margin: 40px auto;
+  max-width: var(--container-width);
+}
+
+/* Div spacing helper (can be extended) */
+div {
+  box-sizing: border-box;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: var(--text);
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--primary);
+}
+ 
+/* =========================
+   MEDIA QUERY TEMPLATE
+   ========================= */
+
+/* Extra small devices (portrait phones, <576px) */
+@media (max-width: 575.98px) {
+/* Sections */
+section.section {
+  margin: 0;
+}
+}
+
+/* Small devices (landscape phones, ≥576px) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  /* styles here */
+}
+
+/* Medium devices (tablets, ≥768px) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  /* Sections */
+  section.section {
+    margin: 0;
+    padding: 10px;
+  }
+  .h1{
+    font-size: 28px;
+  }
+}
+
+/* Large devices (desktops, ≥992px) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  /* Sections */
+  section.section {
+    margin: 0;
+    padding: 10px;
+  }
+}
+
+/* Extra large devices (large desktops, ≥1200px) */
+@media (min-width: 1200px) and (max-width: 1399.98px) {
+section.section {
+    padding: 10px;
+}
+}
+
+/* Extra extra large devices (very large screens, ≥1400px) */
+@media (min-width: 1400px) {
+section.section {
+    padding: 10px;
+}
+}
